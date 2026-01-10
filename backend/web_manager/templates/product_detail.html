@@ -1,0 +1,190 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ product.name }}{% endblock %}
+
+{% block content %}
+<!-- Breadcrumb -->
+<nav class="mb-6">
+    <ol class="flex items-center space-x-2 text-sm text-gray-500">
+        <li><a href="{{ url_for('products') }}" class="hover:text-gray-700">Products</a></li>
+        <li><i class="fas fa-chevron-right text-xs"></i></li>
+        <li class="text-gray-900">{{ product.name[:50] }}{% if product.name|length > 50 %}...{% endif %}</li>
+    </ol>
+</nav>
+
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+    <!-- Image -->
+    <div class="bg-white rounded-lg shadow p-4">
+        <div class="aspect-square bg-gray-100 rounded-lg overflow-hidden">
+            {% if product.image_url %}
+            <img src="{{ product.image_url }}" alt="{{ product.name }}"
+                 class="w-full h-full object-contain"
+                 onerror="this.src='data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect fill=%22%23f3f4f6%22 width=%22100%22 height=%22100%22/><text x=%2250%22 y=%2250%22 text-anchor=%22middle%22 dy=%22.3em%22 fill=%22%239ca3af%22 font-size=%2214%22>No Image</text></svg>'">
+            {% else %}
+            <div class="w-full h-full flex items-center justify-center text-gray-400">
+                <i class="fas fa-image text-6xl"></i>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Details -->
+    <div class="space-y-6">
+        <!-- Header -->
+        <div class="bg-white rounded-lg shadow p-6">
+            {% if product.is_curated %}
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm font-medium bg-yellow-100 text-yellow-800 mb-4">
+                <i class="fas fa-star mr-1"></i>Curated
+            </span>
+            {% endif %}
+
+            <h1 class="text-2xl font-bold text-gray-900">{{ product.name }}</h1>
+
+            <div class="flex items-center mt-4 space-x-4">
+                <span class="text-3xl font-bold text-indigo-600">
+                    {% if product.price %}{{ "%.2f"|format(product.price) }} €{% else %}-{% endif %}
+                </span>
+                {% if product.in_stock %}
+                <span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-green-100 text-green-800">
+                    <i class="fas fa-check mr-1"></i>In Stock
+                </span>
+                {% else %}
+                <span class="inline-flex items-center px-2 py-1 rounded-full text-xs font-medium bg-red-100 text-red-800">
+                    <i class="fas fa-times mr-1"></i>Out of Stock
+                </span>
+                {% endif %}
+            </div>
+
+            <div class="mt-6 flex flex-wrap gap-3">
+                {% if product.tracking_url %}
+                <a href="{{ product.tracking_url }}" target="_blank"
+                   class="inline-flex items-center px-4 py-2 bg-indigo-600 text-white rounded-lg hover:bg-indigo-700 transition">
+                    <i class="fas fa-external-link-alt mr-2"></i>View on Store
+                </a>
+                {% endif %}
+                {% if not product.is_curated and user %}
+                <button onclick="showCurateModal()"
+                        class="inline-flex items-center px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition">
+                    <i class="fas fa-star mr-2"></i>Curate Product
+                </button>
+                {% endif %}
+            </div>
+        </div>
+
+        <!-- Info -->
+        <div class="bg-white rounded-lg shadow p-6">
+            <h2 class="text-lg font-medium text-gray-900 mb-4">Product Information</h2>
+            <dl class="grid grid-cols-2 gap-4">
+                <div>
+                    <dt class="text-sm text-gray-500">Program</dt>
+                    <dd class="text-sm font-medium text-gray-900">{{ product.program_name or '-' }}</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-gray-500">Brand</dt>
+                    <dd class="text-sm font-medium text-gray-900">{{ product.brand or '-' }}</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-gray-500">Category</dt>
+                    <dd class="text-sm font-medium text-gray-900">{{ product.category or '-' }}</dd>
+                </div>
+                <div>
+                    <dt class="text-sm text-gray-500">SKU</dt>
+                    <dd class="text-sm font-medium text-gray-900">{{ product.sku or '-' }}</dd>
+                </div>
+                {% if product.commission_rate %}
+                <div>
+                    <dt class="text-sm text-gray-500">Commission</dt>
+                    <dd class="text-sm font-medium text-gray-900">{{ product.commission_rate }}</dd>
+                </div>
+                {% endif %}
+            </dl>
+        </div>
+
+        <!-- Description -->
+        {% if product.description %}
+        <div class="bg-white rounded-lg shadow p-6">
+            <h2 class="text-lg font-medium text-gray-900 mb-4">Description</h2>
+            <div class="prose prose-sm max-w-none text-gray-600">
+                {{ product.description }}
+            </div>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<!-- Curate Modal -->
+{% if user and not product.is_curated %}
+<div id="curateModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-lg shadow-xl max-w-md w-full mx-4 p-6">
+        <div class="flex justify-between items-center mb-4">
+            <h3 class="text-lg font-medium text-gray-900">Curate Product</h3>
+            <button onclick="hideCurateModal()" class="text-gray-400 hover:text-gray-600">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+
+        <p class="text-sm text-gray-500 mb-4">
+            This will copy the product to Supabase and make it available on the public site.
+        </p>
+
+        <div class="space-y-4">
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-2">Select Tags</label>
+                <div class="max-h-40 overflow-y-auto border border-gray-200 rounded-md p-2 space-y-1">
+                    {% for tag in managed_tags %}
+                    <label class="flex items-center">
+                        <input type="checkbox" class="curate-tag rounded text-indigo-600" value="{{ tag.tag_name }}">
+                        <span class="ml-2 text-sm text-gray-700">{{ tag.tag_name }}</span>
+                    </label>
+                    {% else %}
+                    <p class="text-sm text-gray-500">No tags available</p>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Notes (optional)</label>
+                <textarea id="curateNotes" rows="2"
+                          class="w-full px-3 py-2 border border-gray-300 rounded-md focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+            </div>
+        </div>
+
+        <div class="mt-6 flex space-x-3">
+            <button onclick="hideCurateModal()" class="flex-1 px-4 py-2 bg-gray-100 text-gray-700 rounded-lg hover:bg-gray-200 transition">
+                Cancel
+            </button>
+            <button onclick="curateProduct()" class="flex-1 px-4 py-2 bg-yellow-500 text-white rounded-lg hover:bg-yellow-600 transition">
+                <i class="fas fa-star mr-2"></i>Curate
+            </button>
+        </div>
+    </div>
+</div>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+<script>
+function showCurateModal() {
+    document.getElementById('curateModal').classList.remove('hidden');
+    document.getElementById('curateModal').classList.add('flex');
+}
+
+function hideCurateModal() {
+    document.getElementById('curateModal').classList.add('hidden');
+    document.getElementById('curateModal').classList.remove('flex');
+}
+
+async function curateProduct() {
+    const tags = Array.from(document.querySelectorAll('.curate-tag:checked')).map(cb => cb.value);
+    const notes = document.getElementById('curateNotes').value;
+
+    try {
+        const result = await apiRequest('POST', '/api/products/{{ product.id }}/curate', { tags, notes });
+        showToast('Product curated successfully!', 'success');
+        setTimeout(() => location.reload(), 1500);
+    } catch (error) {
+        console.error(error);
+    }
+}
+</script>
+{% endblock %}

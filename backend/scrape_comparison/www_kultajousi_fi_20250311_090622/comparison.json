@@ -1,0 +1,48 @@
+{
+  "url": "https://www.kultajousi.fi/fi/mood-charms-ranneketju/_20007828/dp",
+  "timestamp": "20250311_090622",
+  "raw_http": {
+    "method": "raw_http",
+    "title": "Mood Charms ranneketju | Kultajousi",
+    "meta_tags": 6,
+    "total_links": 491,
+    "images": 25,
+    "scripts": 37,
+    "content_length": 159657,
+    "has_json_ld": false,
+    "product_price": null
+  },
+  "puppeteer": {
+    "method": "puppeteer",
+    "title": "Mood Charms ranneketju | Kultajousi",
+    "meta_tags": 6,
+    "total_links": 576,
+    "images": 42,
+    "scripts": 41,
+    "content_length": 238539,
+    "has_json_ld": false,
+    "product_price": null
+  },
+  "differences": {
+    "images": {
+      "raw_http": 25,
+      "puppeteer": 42
+    },
+    "method": {
+      "raw_http": "raw_http",
+      "puppeteer": "puppeteer"
+    },
+    "content_length": {
+      "raw_http": 159657,
+      "puppeteer": 238539
+    },
+    "scripts": {
+      "raw_http": 37,
+      "puppeteer": 41
+    },
+    "total_links": {
+      "raw_http": 491,
+      "puppeteer": 576
+    }
+  }
+}

@@ -1,0 +1,30 @@
+# Web framework and tools
+fastapi==0.103.1
+uvicorn==0.23.2
+flask==2.3.3
+flask-socketio==5.3.5
+werkzeug==2.3.7
+
+# HTTP and requests
+requests==2.31.0
+beautifulsoup4==4.12.2
+pyppeteer>=1.0.2
+
+# AI and embeddings
+google-generativeai>=0.3.1
+markdown==3.4.4
+
+# Supabase
+supabase>=2.0.0
+postgrest>=0.10.6
+storage3>=0.6.0
+
+# Utility packages
+python-dotenv==1.0.0
+pydantic==2.3.0
+numpy==1.24.3
+
+# Development tools
+black==23.7.0
+pylint==2.17.5
+pytest==7.4.0

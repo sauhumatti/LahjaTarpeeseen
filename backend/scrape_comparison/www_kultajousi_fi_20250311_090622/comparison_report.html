@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Scraping Comparison: https://www.kultajousi.fi/fi/mood-charms-ranneketju/_20007828/dp</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 20px; color: #333; }
+        h1 { color: #2c3e50; }
+        h2 { color: #3498db; margin-top: 20px; }
+        table { border-collapse: collapse; width: 100%; margin: 20px 0; }
+        th, td { border: 1px solid #ddd; padding: 10px; text-align: left; }
+        th { background-color: #f2f2f2; }
+        tr:nth-child(even) { background-color: #f9f9f9; }
+        .highlight { background-color: #ffe6e6; }
+        .metadata { margin-bottom: 30px; }
+        .screenshots { display: flex; margin: 20px 0; }
+        .screenshot { margin-right: 20px; }
+        pre { background: #f8f8f8; border: 1px solid #ddd; padding: 10px; overflow: auto; }
+        .different { color: #c0392b; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <h1>Scraping Comparison Report</h1>
+    <p><strong>URL:</strong> <a href="https://www.kultajousi.fi/fi/mood-charms-ranneketju/_20007828/dp" target="_blank">https://www.kultajousi.fi/fi/mood-charms-ranneketju/_20007828/dp</a></p>
+    <p><strong>Date:</strong> 2025-03-11 09:06:22</p>
+    
+    <h2>Comparison Summary</h2>
+    <table>
+        <tr>
+            <th>Metric</th>
+            <th>Raw HTTP Request</th>
+            <th>Puppeteer</th>
+            <th>Different?</th>
+        </tr>
+
+        <tr>
+            <td>content_length</td>
+            <td class="different">159657</td>
+            <td class="different">238539</td>
+            <td>True</td>
+        </tr>
+        <tr>
+            <td>has_json_ld</td>
+            <td>False</td>
+            <td>False</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>images</td>
+            <td class="different">25</td>
+            <td class="different">42</td>
+            <td>True</td>
+        </tr>
+        <tr>
+            <td>meta_tags</td>
+            <td>6</td>
+            <td>6</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>method</td>
+            <td class="different">raw_http</td>
+            <td class="different">puppeteer</td>
+            <td>True</td>
+        </tr>
+        <tr>
+            <td>product_price</td>
+            <td>None</td>
+            <td>None</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>scripts</td>
+            <td class="different">37</td>
+            <td class="different">41</td>
+            <td>True</td>
+        </tr>
+        <tr>
+            <td>title</td>
+            <td>Mood Charms ranneketju | Kultajousi</td>
+            <td>Mood Charms ranneketju | Kultajousi</td>
+            <td></td>
+        </tr>
+        <tr>
+            <td>total_links</td>
+            <td class="different">491</td>
+            <td class="different">576</td>
+            <td>True</td>
+        </tr>
+    </table>
+    
+    <h2>Screenshots</h2>
+    <div class="screenshots">
+        <div class="screenshot">
+            <h3>Puppeteer Screenshot</h3>
+            <img src="puppeteer_screenshot.png" alt="Puppeteer Screenshot" style="max-width: 100%; border: 1px solid #ddd;">
+        </div>
+    </div>
+    
+    <h2>Files</h2>
+    <ul>
+        <li><a href="raw_html.txt">Raw HTML Content</a></li>
+        <li><a href="puppeteer_html.txt">Puppeteer HTML Content</a></li>
+        <li><a href="comparison.json">Comparison Data (JSON)</a></li>
+    </ul>
+</body>
+</html>

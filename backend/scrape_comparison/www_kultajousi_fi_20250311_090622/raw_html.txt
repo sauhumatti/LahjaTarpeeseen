@@ -1,0 +1,4098 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="fi">
+	<head><!--base.vm-->
+	 <!--base_index.vm--> 
+   	 <!-- start top skriptit -->
+        <!-- Google Tag Manager -->
+<script data-cookieconsent="ignore">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag("consent", "default", {
+        ad_storage: "denied",
+        analytics_storage: "denied",
+        functionality_storage: "denied",
+        personalization_storage: "denied",
+        security_storage: "granted",
+        wait_for_update: 2000,
+    });
+    gtag("set", "ads_data_redaction", true);
+</script>
+<!-- Google Tag Manager -->
+<script data-cookieconsent="ignore">
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MMPVJDF');
+</script>
+<!-- End Google Tag Manager --> 	<!-- end top skriptit -->
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+	<meta charset="UTF-8">
+			<meta name="description" content="Mood Charms ranneketju " />
+	<meta name="keywords" content="Mood Charms ranneketju,Ylioppilaslahja tytölle, " />
+		<title>Mood Charms ranneketju | Kultajousi</title>
+			<link rel="canonical" href="/fi/mood-charms-ranneketju/_20007828/dp" /> 		<script id="Cookiebot" src="https://consent.cookiebot.com/uc.js" data-cbid="06163571-6d4d-4735-bbf2-cdc8fc5c3f4f" data-blockingmode="auto" type="text/javascript"></script>
+
+	<meta name="facebook-domain-verification" content="xgqf8ssgpkxhno7no0ql9gngrvzb1d" />
+ 
+   
+   <script type="text/javascript" async src="//cdn-sitegainer.com/sitegainer_5619689.js"></script>
+   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+
+    <!-- bootstrap: Latest compiled and minified CSS -->
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css" integrity="sha384-BVYiiSIFeK1dGmJRAkycuHAHRg32OmUcww7on3RYdg4Va+PmSTsz/K68vbdEjh4u"
+        crossorigin="anonymous">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/9.7.1/css/bootstrap-slider.min.css" rel="stylesheet">
+    
+    <!-- bootstrap: Latest compiled and minified JavaScript -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js" integrity="sha384-Tc5IQib027qvyjSMfHjOMaLkfuWVxZxUPnCJA7l2mCWNIpG9mGCD8wGNIcPD7Txa"
+        crossorigin="anonymous"></script>
+
+    <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet" integrity="sha384-wvfXpqpZZVQGK6TAh5PVlGOfQNHSoD2xbE+QkPxCAFlNEevoEH3Sl0sibVcOQVnN" crossorigin="anonymous">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick.css" />
+    <!-- Add the slick-theme.css if you want default styling -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick-theme.css" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,400i,600,700" rel="stylesheet"> 
+     <link href="https://fonts.googleapis.com/css?family=EB+Garamond&amp;subset=latin-ext" rel="stylesheet">
+                   <link href="/wsgenerated/cssBundle_1733350949_b8e06fab2cacfaf57a73f5c1ae373ed8e0d6b23f.css" rel="stylesheet" type="text/css" />
+
+    <link href="/themes/bootstrap/css/style.css?v=4" rel="stylesheet" type="text/css" /><!--jotta css paivittyisi-->
+        		
+ <!-- start analytics head -->
+        <!-- <script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-60367900-1', 'auto', {'allowLinker': true});
+  ga('require', 'linker');
+  ga('linker:autoLink', ['taiqa.com']);
+  ga('send', 'pageview');
+
+</script> -->
+<!-- Google Tag Manager 
+<script>
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-MMPVJDF');
+</script>-->
+<!-- End Google Tag Manager -->
+<script>
+function myFunction() {
+  var dots = document.getElementById("dots");
+  var moreText = document.getElementById("more");
+  var btnText = document.getElementById("myBtn");
+
+  if (dots.style.display === "none") {
+    dots.style.display = "inline";
+    btnText.innerHTML = "Lue lisää";
+    moreText.style.display = "none";
+  } else {
+    dots.style.display = "none";
+    btnText.innerHTML = "Vähemmän";
+    moreText.style.display = "inline";
+  }
+}
+</script>
+<!--<script>
+function toggle() {
+	var more = document.getElementById("more");
+	var moreText = document.getElementById("less")
+}
+</script>-->
+<script>
+function Hide(HideID) 
+{
+  HideID.style.display = "none"; 
+}
+</script> <!-- end analytics head -->
+	
+<!-- Start Visual Website Optimizer Asynchronous Code --> 
+<script type='text/javascript'> 
+var _vwo_code=(function(){ var account_id=9176, settings_tolerance=2000, library_tolerance=2500, use_existing_jquery=false, /* DO NOT EDIT BELOW THIS LINE */ f=false,d=document;return{use_existing_jquery:function(){return use_existing_jquery;},library_tolerance:function(){return library_tolerance;},finish:function(){if(!f){f=true;var a=d.getElementById('_vis_opt_path_hides');if(a)a.parentNode.removeChild(a);} },finished:function(){return f;},load:function(a){var b=d.createElement('script');b.src=a;b.type='text/javascript';b.innerText;b.onerror=function(){_vwo_code.finish();};d.getElementsByTagName('head')[0].appendChild(b);},init:function(){settings_timer=setTimeout('_vwo_code.finish()',settings_tolerance);this.load('//dev.visualwebsiteoptimizer.com/j.php?a='+account_id+'&u='+encodeURIComponent(d.URL)+'&r='+Math.random());var a=d.createElement('style'),b='body{opacity:0!important;filter:alpha(opacity=0) !important;background:none !important;}',h=d.getElementsByTagName('head')[0];a.setAttribute('id','_vis_opt_path_hides');a.setAttribute('type','text/css');if(a.styleSheet)a.styleSheet.cssText=b;else a.appendChild(d.createTextNode(b));h.appendChild(a);return settings_timer;}};}());_vwo_settings_timer=_vwo_code.init();
+</script>
+<!-- End Visual Website Optimizer Asynchronous Code -->
+
+  <!-- nosto.com -->
+ <!--
+ <script type="text/javascript">
+//<![CDATA[
+(function(){function a(a){var b,c,d=window.document.createElement("iframe");d.src="javascript:false",(d.frameElement||d).style.cssText="width: 0; height: 0; border: 0";var e=window.document.createElement("div");e.style.display="none";var f=window.document.createElement("div");e.appendChild(f),window.document.body.insertBefore(e,window.document.body.firstChild),f.appendChild(d);try{c=d.contentWindow.document}catch(g){b=document.domain,d.src="javascript:var d=document.open();d.domain='"+b+"';void(0);",c=d.contentWindow.document}return c.open()._l=function(){b&&(this.domain=b);var c=this.createElement("scr".concat("ipt"));c.src=a,this.body.appendChild(c)},c.write("<bo".concat('dy onload="document._l();">')),c.close(),d}var b="nostojs";window[b]=window[b]||function(a){(window[b].q=window[b].q||[]).push(a)},window[b].l=new Date;var c=function(d,e){if(!document.body)return setTimeout(function(){c(d,e)},30);e=e||{},window[b].o=e;var f=document.location.protocol,g=["https:"===f?f:"http:","//",e.host||"connect.nosto.com",e.path||"/include/",d].join("");a(g)};window[b].init=c})();
+
+nostojs.init('kultajousi');
+
+//]]>
+</script>-->
+<!-- Start of kultajousi Zendesk Widget script -->
+<script id="ze-snippet" src="https://static.zdassets.com/ekr/snippet.js?key=78efbde8-07b5-455f-b049-f823ae5dcab9"> </script>
+<!-- End of kultajousi Zendesk Widget script -->
+<script>
+ window.zESettings = {
+
+  webWidget: {
+
+    launcher: {
+
+      chatLabel: {  // asetataan launcher-painikkeen teksti Chatin tapauksessa.
+
+       '*': 'Chat'
+       }
+      }
+     }
+    };
+</script>
+<style>
+  .mobile-cart-amount {
+ position: relative;
+    top: 6px;
+    font-size: 27px;
+    color: #fff;
+    text-align: right;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.mobile-cart-button a:hover {
+   text-decoration: none;
+}
+</style>
+
+<!-- HelloRetail script start -->
+<script>
+(function() {
+var aws = document.createElement('script');
+aws.type = 'text/javascript';
+if (typeof(aws.async) != "undefined") { aws.async = true; }
+aws.src = 'https://d1pna5l3xsntoj.cloudfront.net/scripts/company/awAddGift.js#D9359397CF5FFC02D737EAA3BBC71BB4';
+var s = document.getElementsByTagName('script')[0];
+s.parentNode.insertBefore(aws, s);
+})();
+</script>
+<!-- HelloRetail script end -->
+
+	</head>
+	<body>
+ <script  data-cookieconsent="ignore" 
+        async
+        data-environment="production"
+        src="https://js.klarna.com/web-sdk/v1/klarna.js"
+        data-client-id="klarna_live_client_R2klWm1uMklKbzUkeUloa05TZkwqPzB3cHE1end1L3EsNDgxZmE3NTctNGU4OC00N2ViLThhNzgtY2ZlNThjZGMyZWNkLDEseWJDRXlDcElJeHVBQU50a1Q4ZDlkVFM4MWg0c3RrWFlqTVg2R295NUhUdz0">
+    </script>
+ 	
+
+		 <div id="header-container">
+  
+       
+      <!--megamenu alkaa-->
+      <div>
+<div class="toimitus">
+	<div class="ShowHide" id="Bar">
+		<div id="right" style="float: right; width:30px; height:20px; text-align:center color: #ffff00;;">
+  		  	<a href="#" onclick="Hide(Bar);">X</a>
+  		</div>
+  		<div id="left" >
+  			<a> <div class="koodi">
+<p style="text-align: center;"><a href="https://www.kultajousi.fi/fi/kaikki-korut/4126/dg?closeGroup=4126"><strong>Toimitus 0 &euro; v&auml;h. 50 &euro; tilauksiin Postiin ja Postin noutopisteisiin.<br /></strong></a></p>
+</div></a>
+    			<a> <p>-25% L&auml;hes kaikesta koodilla KARKELOT25</p>
+<div>Alennus lasketaan normaalihinnoista. Tarjous ei koske uutuuksia, eik&auml; tuotemerkkej&auml;: Fenia, Kalevala Love, Sif Jakobs, Erika Vikman, Tarkkanen, We4you, Tissot, Seiko, Gant Prestige ja Casio Pro. Tarjous ei koske my&ouml;sk&auml;&auml;n tilaustuotteita tai lahjakortteja.</div>
+<div>&nbsp;</div>
+<div>Tarjous voimassa 18.-20.10.2024.</div></a>
+  		</div>
+  		<!--<div id="left">
+    			<a style="color: #ffff00;"> </a>
+		</div>-->
+	</div>
+</div>
+</div>
+<script>(function (w,d,s,o,r,js,fjs) {
+    w[r]=w[r]||function() {(w[r].q = w[r].q || []).push(arguments)}
+    w[r]('app', 'ZcI4Tt8hH');
+    if(d.getElementById(o)) return;
+    js = d.createElement(s), fjs = d.getElementsByTagName(s)[0];
+    js.id = o; js.src = 'https://embed.trustmary.com/embed.js'; 
+    js.async = 1; fjs.parentNode.insertBefore(js, fjs);
+  }(window, document, 'script', 'trustmary-embed', 'tmary'));
+</script>
+<!--<div class="toimitus">
+	<div class="ShowHide" id="Bar">
+		<div id="right" style="float: right; width:30px; height:20px; text-align:center color: #ffff00;;">
+  		  	<a href="#" onclick="Hide(Bar);">X</a>
+  		</div>
+  		<div id="left" >
+    			<a> <p>-25% L&auml;hes kaikesta koodilla KARKELOT25</p>
+<div>Alennus lasketaan normaalihinnoista. Tarjous ei koske uutuuksia, eik&auml; tuotemerkkej&auml;: Fenia, Kalevala Love, Sif Jakobs, Erika Vikman, Tarkkanen, We4you, Tissot, Seiko, Gant Prestige ja Casio Pro. Tarjous ei koske my&ouml;sk&auml;&auml;n tilaustuotteita tai lahjakortteja.</div>
+<div>&nbsp;</div>
+<div>Tarjous voimassa 18.-20.10.2024.</div></a>
+  		</div>
+  		<div id="left">
+    			<a style="color: #ffff00;"> </a>
+		</div>
+	</div>
+</div> -->
+<p style="padding-top: 10px;"></p>
+
+
+
+<!--<div class="toimitus">
+        <p>-25% L&auml;hes kaikesta koodilla KARKELOT25</p>
+<div>Alennus lasketaan normaalihinnoista. Tarjous ei koske uutuuksia, eik&auml; tuotemerkkej&auml;: Fenia, Kalevala Love, Sif Jakobs, Erika Vikman, Tarkkanen, We4you, Tissot, Seiko, Gant Prestige ja Casio Pro. Tarjous ei koske my&ouml;sk&auml;&auml;n tilaustuotteita tai lahjakortteja.</div>
+<div>&nbsp;</div>
+<div>Tarjous voimassa 18.-20.10.2024.</div>
+        </div>-->
+
+
+           
+
+<!-- Facebook Pixel Code 1-->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2200914086855864' );
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2200914086855864&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Facebook Pixel Code -->
+
+<!--
+Start of DoubleClick Floodlight Tag: Please do not remove
+Activity name of this tag: Kultajousi | All Pages
+URL of the webpage where the tag is expected to be placed: http://www.kultajousi.fi
+This tag must be placed between the <body> and </body> tags, as close as possible to the opening tag.
+Creation Date: 05/17/2017
+-->
+<script type="text/javascript">
+var url_path = window.location.pathname;
+var axel = Math.random() + "";
+var a = axel * 10000000000000;
+document.write('<iframe src="https://6901208.fls.doubleclick.net/activityi;src=6901208;type=allpa0;cat=kulta0;u1='+ url_path +';dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;ord=' + a + '?" width="1" height="1" frameborder="0" style="display:none"></iframe>');
+</script>
+<noscript>
+<iframe src="https://6901208.fls.doubleclick.net/activityi;src=6901208;type=allpa0;cat=kulta0;u1='+ url_path +';dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;ord=1?" width="1" height="1" frameborder="0" style="display:none"></iframe>
+</noscript>
+<!-- End of DoubleClick Floodlight Tag: Please do not remove -->
+
+
+        
+        		
+
+            <!-- yläosa -->
+            <div class="container">
+            
+            <div class="col-sm-7 col-xs-12 col-sm-push-5 ">
+                <!-- linkkejä  -->
+                <ul class="header-first-buttons pull-right">
+					
+
+<li class="cart-item">
+		<span class="desktop-cart-button hidden-xs">
+		<a href="/fi/tilaus/ostoskori"><img src="/themes/global/pic/ostoskori.svg" title="Ostoskori on tyhjä" alt="Ostoskori" width="50" /> 
+			<span>Ostoskori on tyhjä</span>
+		</a>
+	         	</span>
+	</li>
+
+                </ul>
+            </div>
+           
+            <div class="col-xs-2 visible-xs-block"></div>
+
+            <div class="col-sm-5 col-sm-pull-7 hidden-xs">
+                <!-- logo yms-->
+                <a href="/fi/"><img src="/themes/global/pic/kultajousi-logo.png" alt="Kultajousi" width="271" height="95"></a>
+
+            </div>
+            <br>
+            <div class="col-xs-2 visible-xs-block"></div>
+            <div class="col-md-4 col-xs-12 hidden-xs">
+
+
+            </div>
+            </div>
+
+<div class="container">
+
+<div style="color: #FFFF01;" class="before-search">
+		<div class="before-search-content"><!--<p>Tilaa valmistujaislahjat viimeistään sunnuntaina 30.5. 
+<strong>Ei koske tilaustuotteita</strong></p>--></div>
+		</div>
+	<div class="before-search-banner"> 
+		<div class="hidden-xs">
+		<br>
+			<!--<a href="https://www.kultajousi.fi/fi/ystavanpaiva/4853/dg?closeGroup=4853"><img src="/img/Etusivu_minibanneri/Ystis_2022_1140x120_yläbanneri.jpg"></a>-->
+			<span class="dyn-ylabanneri"><p><a href="https://www.kultajousi.fi/fi/saastopaivat-2025/5390/dg?closeGroup=5390"><img src="https://www.kultajousi.fi/img/KJ25_S&auml;&auml;st&ouml;p&auml;iv&auml;t_kev&auml;t/KJ25_S&auml;&auml;st&ouml;p&auml;iv&auml;t_kev&auml;t_1140x200_desktop.jpg" alt="" /></a></p></span>
+		</div>
+		
+	</div>
+</div>
+<div class="header-second">
+    <div class="container">	
+        <div class="row  hidden-xs" style="clear:both;">
+            <div class="col-md-12">
+                <!--search-->
+                <form class="haku" method="get" action="/fi/tuotteet/hakutulokset">
+     <input type="text" name="q" placeholder="Hae tuotteita, tuotemerkkejä, lahjaideoita">
+      	<input type="hidden" value="created" name="orderby">
+	<input type="hidden" value="desc" name="order">
+      	<button class="button" type="submit" title="Hae">
+		<i class="fa fa-search" aria-hidden="true"></i>
+	</button>
+</form>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container  hidden-xs">
+<div class="before-search-banner row">
+<div class="col-sm-2 col-xs-6">
+<a href="/fi/uutuudet-/3919/dg?closeGroup=3919&amp;orderby=price&amp;order=desc">
+	<img src=/img/Etusivu_minibanneri/desktop-napit-uutuudet.jpg
+ onmouseover="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-pohja-uutuudet.jpg'"
+onmouseout="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-uutuudet.jpg'">
+	</a>
+	</div>
+<div class="col-sm-2 col-xs-4">
+<a href="/fi/kaikki-sormukset/4536/dg?closeGroup=4536">
+	<img src=/img/Etusivu_minibanneri/desktop-napit-sormukset.jpg
+onmouseover="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-pohja-sormukset.jpg'"
+onmouseout="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-sormukset.jpg'">
+	</a>
+	</div>
+<div class="col-sm-2 col-xs-4">
+<a href="/fi/kaikki-korvakorut-ja-korvikset/4517/dg?closeGroup=4517">
+	<img src=/img/Etusivu_minibanneri/desktop-napit-korvakorut.jpg
+onmouseover="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-pohja-korvakorut.jpg'"
+onmouseout="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-korvakorut.jpg'">
+	</a>
+	</div>
+	<div class="col-sm-2 col-xs-4">
+	<a href="/fi/kaikki-kaulakorut-ja-kaulaketjut/4521/dg?closeGroup=4521">
+	<img src=/img/Etusivu_minibanneri/desktop-napit-kaulakorut.jpg
+onmouseover="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-pohja-kaulakorut.jpg'"
+onmouseout="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-kaulakorut.jpg'">
+	</a>
+	</div>
+<div class="col-sm-2 col-xs-4">
+<a href="/fi/kaikki-rannekorut-ja-ranneketjut/4559/dg?closeGroup=4559">
+	<img src=/img/Etusivu_minibanneri/desktop-napit-rannekorut.jpg
+onmouseover="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-pohja-rannekorut.jpg'"
+onmouseout="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-rannekorut.jpg'">
+	</a>
+	</div>
+<div class="col-sm-2 col-xs-4">
+<a href="/fi/tuotteet/fi/kaikki-kellot-ja-rannekellot/4110/dg?closeGroup=4110">
+	<img src=/img/Etusivu_minibanneri/desktop-napit-kellot.jpg
+onmouseover="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-pohja-kellot.jpg'"
+onmouseout="this.src='https://www.kultajousi.fi/img/Etusivu_minibanneri/desktop-napit-kellot.jpg'">
+	</a>
+	</div>
+</div>
+</div>
+
+	<!-- Navbar smartmenu -->
+
+<div class="header-third">
+    <div class="container" >
+        <nav class="main-nav smartmenu" >
+
+
+            <!-- Mobile menu toggle button (hamburger/x icon) -->
+            <input id="main-menu-state" type="checkbox" />
+            <label class="main-menu-btn" for="main-menu-state">
+				<span class="main-menu-btn-icon"></span> Toggle main menu visibility
+			</label>
+			<h2 class="nav-brand visible-xs-block ">
+                <!-- logo mobiilissa keskellä -->
+                <a href="/fi/"> <img src="/themes/global/pic/kultajousi-logo.png" style="width:145px" alt="Kultajousi">
+                </a>
+            </h2>
+            
+
+
+		<span class="mobile-cart-button visible-xs-block"><a href="/fi/tilaus/ostoskori"><img src="/themes/global/pic/ostoskori.svg" alt="Ostoskori" width="50"></a>
+	
+
+   	</span>
+	
+            
+            <!-- Dropdown nav -->
+						<style>
+			/*.smartmenu .gid1141,
+			.smartmenu .gid1749,*/
+			.smartmenu .gid2998,
+			.smartmenu .gid2921,  
+			.smartmenu .gid3919,
+			.smartmenu .gid2445,
+			.smartmenu .gid2493  
+			{display:none;}
+			.visible-xs-block .before-search-banner.row {margin-top: 8px;}
+			.visible-xs-block .before-search-banner.row a {margin-bottom:8px;}	
+			@media (min-width: 1200px) {
+			.sm-clean a, .sm-clean a:hover, .sm-clean a:focus, .sm-clean a:active, .sm-clean a.highlighted {
+			    padding: 12px 28px;
+			}		
+			</style>
+            <ul id="main-menu" class="sm sm-clean sm-menu">
+                <li class="groupTreeLevel0 gid hassub">
+                    <a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/info/tuotemerkit?openGroup=307">Tuotemerkit</a>
+                   <ul class="kj-dropdown-menu paa">
+                     <!--tm-->
+															
+		<li class="groupTreeLevel1 gid1607  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/abc/1607/dg?closeGroup=1607">ABC </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1223  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/aumore/1223/dg?closeGroup=1223">AuMore </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3776  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/b.bossy/3776/dg?closeGroup=3776">B.Bossy </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid670  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/boss/670/dg?closeGroup=670">Boss </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid4914  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/calvin-klein/4914/dg?closeGroup=4914">Calvin Klein </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1079 hassub open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/casio/1079/dg?closeGroup=1079">Casio </a> 
+						
+					<ul class="kj-dropdown-menu ao">
+																			
+		<li class="groupTreeLevel2 gid5342  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/casio/5342/dg?closeGroup=5342">Casio </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5328  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/casio-pro/5328/dg?closeGroup=5328">Casio Pro </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5329  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/casio-vintage/5329/dg?closeGroup=5329">Casio Vintage </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5330  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/casio-g-shock/5330/dg?closeGroup=5330">Casio G-Shock </a> 
+						
+					</li>
+							</ul>
+			</li>
+																						
+		<li class="groupTreeLevel1 gid668  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/citizen/668/dg?closeGroup=668">Citizen </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid4721  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/connoisseurs/4721/dg?closeGroup=4721">Connoisseurs </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1738  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/duetto/1738/dg?closeGroup=1738">Duetto </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid4926  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/fenia/4926/dg?closeGroup=4926">Fenia </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid4838 hassub open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/gant/4838/dg?closeGroup=4838">Gant </a> 
+						
+					<ul class="kj-dropdown-menu ao">
+																			
+		<li class="groupTreeLevel2 gid5343  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/gant/5343/dg?closeGroup=5343">Gant </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5334  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/gant-prestige/5334/dg?closeGroup=5334">Gant Prestige </a> 
+						
+					</li>
+							</ul>
+			</li>
+																						
+		<li class="groupTreeLevel1 gid1400  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/ghw/1400/dg?closeGroup=1400">GHW </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid4723  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/hagerty/4723/dg?closeGroup=4723">Hagerty </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1141 hassub open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala/1141/dg?closeGroup=1141">Kalevala </a> 
+						
+					<ul class="kj-dropdown-menu ao">
+																			
+		<li class="groupTreeLevel2 gid3161  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-uutuudet/3161/dg?closeGroup=3161">Kalevala uutuudet </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5323  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-x-marimekko-unikko/5323/dg?closeGroup=5323">Kalevala x Marimekko Unikko </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5311  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-mannyt/5311/dg?closeGroup=5311">Kalevala Männyt </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3748  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-originals/3748/dg?closeGroup=3748">Kalevala Originals </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3749  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-modern/3749/dg?closeGroup=3749">Kalevala Modern </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3202  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-klassikot/3202/dg?closeGroup=3202">Kalevala Klassikot </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3162  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-kaulakorut-ja-riipukset/3162/dg?closeGroup=3162">Kalevala kaulakorut ja riipukset </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3163  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-korvakorut/3163/dg?closeGroup=3163">Kalevala korvakorut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3164  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-rannekorut/3164/dg?closeGroup=3164">Kalevala rannekorut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3165  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-rintakorut/3165/dg?closeGroup=3165">Kalevala rintakorut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3413  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-ristit/3413/dg?closeGroup=3413">Kalevala ristit </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3061  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-sormukset/3061/dg?closeGroup=3061">Kalevala sormukset </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3166  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-miesten-mallit/3166/dg?closeGroup=3166">Kalevala miesten mallit </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1178  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-muut-tuotteet/1178/dg?closeGroup=1178">Kalevala muut tuotteet </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5020  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-amuletti/5020/dg?closeGroup=5020">Kalevala Amuletti </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4871  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-aurinkoleijona/4871/dg?closeGroup=4871">Kalevala Aurinkoleijona </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1441  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-eira/1441/dg?closeGroup=1441">Kalevala Eira </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1671  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-elaman-roihu/1671/dg?closeGroup=1671">Kalevala Elämän roihu </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1144  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-euran-sydan/1144/dg?closeGroup=1144">Kalevala Euran sydän </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2264  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-haave/2264/dg?closeGroup=2264">Kalevala Haave </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4932  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-haltija/4932/dg?closeGroup=4932">Kalevala Haltija </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4731  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-hannunvaakuna/4731/dg?closeGroup=4731">Kalevala Hannunvaakuna </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1147  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-illusioni/1147/dg?closeGroup=1147">Kalevala Illusioni </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2955  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-ilonristi/2955/dg?closeGroup=2955">Kalevala Ilonristi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3745  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-kaaria/3745/dg?closeGroup=3745">Kalevala Kaaria </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3503  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-kaikuja/3503/dg?closeGroup=3503">Kalevala Kaikuja </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4983  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-kesayon-ruusu/4983/dg?closeGroup=4983">Kalevala Kesäyön ruusu </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1436  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-kosmos/1436/dg?closeGroup=1436">Kalevala Kosmos </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1153  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-kuutar/1153/dg?closeGroup=1153">Kalevala Kuutar </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1494  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-lapsi-korut/1494/dg?closeGroup=1494">Kalevala Lapsi -korut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4945  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-love/4945/dg?closeGroup=4945">Kalevala Love </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3975  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-louhetar/3975/dg?closeGroup=3975">Kalevala Louhetar </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1156  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-lumikukka/1156/dg?closeGroup=1156">Kalevala Lumikukka </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5272  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-lahella/5272/dg?closeGroup=5272">Kalevala Lähellä </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1161  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-naisen-aani/1161/dg?closeGroup=1161">Kalevala Naisen ääni </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2691  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-neliapila/2691/dg?closeGroup=2691">Kalevala Neliapila </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2952  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-onnenhelmi/2952/dg?closeGroup=2952">Kalevala Onnenhelmi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2274  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-onnenristi/2274/dg?closeGroup=2274">Kalevala Onnenristi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4730  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-osmansolmu/4730/dg?closeGroup=4730">Kalevala Osmansolmu </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3746  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-paratiisi/3746/dg?closeGroup=3746">Kalevala Paratiisi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5003  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-pohjankarhu/5003/dg?closeGroup=5003">Kalevala Pohjankarhu </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1900  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-rajalin/1900/dg?closeGroup=1900">Kalevala Rajalin </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4734  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-roosa-nauha/4734/dg?closeGroup=4734">Kalevala Roosa nauha </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1168  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-siivet/1168/dg?closeGroup=1168">Kalevala Siivet </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3201  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-suomen-naarasleijona/3201/dg?closeGroup=3201">Kalevala Suomen Naarasleijona </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5253  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-taikalintu/5253/dg?closeGroup=5253">Kalevala Taikalintu </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1171  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-talon-sydan/1171/dg?closeGroup=1171">Kalevala Talon sydän </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4732  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-teljanneito/4732/dg?closeGroup=4732">Kalevala Teljänneito </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2272  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-toivonristi/2272/dg?closeGroup=2272">Kalevala Toivonristi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1173  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-torin-vasara/1173/dg?closeGroup=1173">Kalevala Torin vasara </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5111  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-tundra/5111/dg?closeGroup=5111">Kalevala Tundra </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2365  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-valoisa/2365/dg?closeGroup=2365">Kalevala Valoisa </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1175  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-vanamo/1175/dg?closeGroup=1175">Kalevala Vanamo </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3974  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-vetovoima/3974/dg?closeGroup=3974">Kalevala Vetovoima </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3504  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-vilho/3504/dg?closeGroup=3504">Kalevala Vilho </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1177  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-vaino/1177/dg?closeGroup=1177">Kalevala Väinö </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2260  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kalevala-ystavanristi/2260/dg?closeGroup=2260">Kalevala Ystävänristi </a> 
+						
+					</li>
+							</ul>
+			</li>
+																						
+		<li class="groupTreeLevel1 gid691  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kultakeskus/691/dg?closeGroup=691">Kultakeskus </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2238  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/laukka/2238/dg?closeGroup=2238">Laukka </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2769  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/leijona/2769/dg?closeGroup=2769">Leijona </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3478  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/leijona-swiss/3478/dg?closeGroup=3478">Leijona Swiss </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3062  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lox/3062/dg?closeGroup=3062">LOX </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1749 hassub open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava/1749/dg?closeGroup=1749">Lumoava </a> 
+						
+					<ul class="kj-dropdown-menu ao">
+																			
+		<li class="groupTreeLevel2 gid3167  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/uutuudet/3167/dg?closeGroup=3167">Uutuudet </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3168  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/kaulakorut-ja-riipukset/3168/dg?closeGroup=3168">Kaulakorut ja riipukset </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3169  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/korvakorut/3169/dg?closeGroup=3169">Korvakorut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3170  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/rannekorut/3170/dg?closeGroup=3170">Rannekorut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3173  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/sormukset/3173/dg?closeGroup=3173">Sormukset </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3172  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/miehelle/3172/dg?closeGroup=3172">Miehelle </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3747  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/ensilahjat/3747/dg?closeGroup=3747">Ensilahjat </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3174  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/muut/3174/dg?closeGroup=3174">Muut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2693  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-aarni/2693/dg?closeGroup=2693">Lumoava Aarni </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5166  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-aika/5166/dg?closeGroup=5166">Lumoava Aika </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1754  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-bella/1754/dg?closeGroup=1754">Lumoava Bella </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5282  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-bohemian/5282/dg?closeGroup=5282">Lumoava Bohemian </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4874  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-daisy/4874/dg?closeGroup=4874">Lumoava Daisy </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4895  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-elamantahti/4895/dg?closeGroup=4895">Lumoava Elämäntähti </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3649  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-greta/3649/dg?closeGroup=3649">Lumoava Greta </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1750  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hali/1750/dg?closeGroup=1750">Lumoava Hali </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3131  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-helmi/3131/dg?closeGroup=3131">Lumoava Helmi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3371  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hento/3371/dg?closeGroup=3371">Lumoava Hento </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1756  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hertta/1756/dg?closeGroup=1756">Lumoava Hertta </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3650  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hilla/3650/dg?closeGroup=3650">Lumoava Hilla </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1773  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hunaja/1773/dg?closeGroup=1773">Lumoava Hunaja </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3344  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hurma/3344/dg?closeGroup=3344">Lumoava Hurma </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3651  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-hoyhen/3651/dg?closeGroup=3651">Lumoava Höyhen </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4896  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-ilmari/4896/dg?closeGroup=4896">Lumoava Ilmari </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5165  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-joutsenet/5165/dg?closeGroup=5165">Lumoava Joutsenet </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3451  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-kaikkeus/3451/dg?closeGroup=3451">Lumoava Kaikkeus </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5096  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-kukinto/5096/dg?closeGroup=5096">Lumoava Kukinto </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5095  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-kuutti/5095/dg?closeGroup=5095">Lumoava Kuutti </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4747  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-linnunrata/4747/dg?closeGroup=4747">Lumoava Linnunrata </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5327  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-liza/5327/dg?closeGroup=5327">Lumoava Liza </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3452  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-love/3452/dg?closeGroup=3452">Lumoava Love </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5054  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-luoto/5054/dg?closeGroup=5054">Lumoava Luoto </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5326  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-maininki/5326/dg?closeGroup=5326">Lumoava Maininki </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5281  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-matka/5281/dg?closeGroup=5281">Lumoava Matka </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1760  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-nefer/1760/dg?closeGroup=1760">Lumoava Nefer </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4946  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-oiva/4946/dg?closeGroup=4946">Lumoava Oiva </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2696  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-onnekas/2696/dg?closeGroup=2696">Lumoava Onnekas </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1762  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-pihla/1762/dg?closeGroup=1762">Lumoava Pihla </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2695  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-polku/2695/dg?closeGroup=2695">Lumoava Polku </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid2348  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-rakkain/2348/dg?closeGroup=2348">Lumoava Rakkain </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5183  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-rossi/5183/dg?closeGroup=5183">Lumoava Rossi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5097  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-salaisuus/5097/dg?closeGroup=5097">Lumoava Salaisuus </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3128  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-silmu/3128/dg?closeGroup=3128">Lumoava Silmu </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid1752  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-soturi/1752/dg?closeGroup=1752">Lumoava Soturi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3370  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-sade/3370/dg?closeGroup=3370">Lumoava Säde </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3126  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-taika/3126/dg?closeGroup=3126">Lumoava Taika </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid5283  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-tanssi/5283/dg?closeGroup=5283">Lumoava Tanssi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4515  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-toivo/4515/dg?closeGroup=4515">Lumoava Toivo </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4981  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-valtiatar/4981/dg?closeGroup=4981">Lumoava Valtiatar </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3794  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-verso/3794/dg?closeGroup=3794">Lumoava Verso </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4514  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-yolento/4514/dg?closeGroup=4514">Lumoava Yölento </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid3655  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/lumoava-1917/3655/dg?closeGroup=3655">Lumoava 1917 </a> 
+						
+					</li>
+							</ul>
+			</li>
+																						
+		<li class="groupTreeLevel1 gid2170  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/mood/2170/dg?closeGroup=2170">Mood </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2389  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/muumi/2389/dg?closeGroup=2389">Muumi </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid677  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/o.n.e/677/dg?closeGroup=677">o.n.e </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid692  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/pirami/692/dg?closeGroup=692">Pirami </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid671  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/princess/671/dg?closeGroup=671">Princess </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2171  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/q-scandinavia/2171/dg?closeGroup=2171">Q Scandinavia </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid676  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/schalins/676/dg?closeGroup=676">Schalins </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1121 hassub open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/seiko/1121/dg?closeGroup=1121">Seiko </a> 
+						
+					<ul class="kj-dropdown-menu ao">
+																			
+		<li class="groupTreeLevel2 gid4599  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/seiko/4599/dg?closeGroup=4599">Seiko </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4600  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/seiko-prospex/4600/dg?closeGroup=4600">Seiko Prospex </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4601  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/seiko-5-sports/4601/dg?closeGroup=4601">Seiko 5 Sports </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel2 gid4602  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/seiko-presage/4602/dg?closeGroup=4602">Seiko Presage </a> 
+						
+					</li>
+							</ul>
+			</li>
+																						
+		<li class="groupTreeLevel1 gid5185  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/sif-jakobs/5185/dg?closeGroup=5185">Sif Jakobs </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2994  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/sno-of-sweden/2994/dg?closeGroup=2994">SNÖ of Sweden </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid1431  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/steel4u/1431/dg?closeGroup=1431">Steel4U </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2271  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/story-of-love/2271/dg?closeGroup=2271">Story of Love </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2961  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/swarovski/2961/dg?closeGroup=2961">Swarovski </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3056  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/tapio-wirkkala/3056/dg?closeGroup=3056">Tapio Wirkkala </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3154  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/tappara-korut/3154/dg?closeGroup=3154">Tappara Korut </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid5333  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/tarkkanen/5333/dg?closeGroup=5333">Tarkkanen </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3400  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/tissot/3400/dg?closeGroup=3400">Tissot </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid3052  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/tommi-soidinmaki/3052/dg?closeGroup=3052">Tommi Soidinmäki </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid684  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/tommy-hilfiger/684/dg?closeGroup=684">Tommy Hilfiger </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid2837  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/villeroy-boch/2837/dg?closeGroup=2837">Villeroy &amp; Boch </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid5242  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/we4you/5242/dg?closeGroup=5242">We4you </a> 
+						
+					</li>
+																			
+		<li class="groupTreeLevel1 gid5125  open ">
+										<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/ogon-design/5125/dg?closeGroup=5125">Ögon Design </a> 
+						
+					</li>
+								
+	<!--.tm-->   
+                    </ul>
+                </li>	<!-- end tuotemerkit-->
+			
+																							 								
+								
+																				
+				<li class="sm-menu groupTreeLevel0 gid4104 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/tuotteet/4104/dg?closeGroup=4104">Tuotteet</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid4106 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/korut/4106/dg?closeGroup=4106">Korut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4126  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-korut/4126/dg?closeGroup=4126">Kaikki korut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4396 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/korvakorut-ja-korvikset/4396/dg?closeGroup=4396">Korvakorut ja korvikset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4517  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-korvakorut-ja-korvikset/4517/dg?closeGroup=4517">Kaikki korvakorut ja korvikset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2520  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttikorvakorut/4136/dg?openGroup=4136">Timanttikorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2521  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-korvakorut/4144/dg?openGroup=4144">Kultaiset korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4554  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/valkokultakorvakorut/4554/dg?closeGroup=4554">Valkokultakorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2522  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-korvakorut/4147/dg?openGroup=4147">Hopeiset korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4550  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/helmikorvakorut/4550/dg?closeGroup=4550">Helmikorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2523  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kirurginteras-korvakorut-ja-teraskorvakorut/2523/dg?closeGroup=2523">Kirurginteräs korvakorut ja teräskorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4551  open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/princess-timanttikorvakorut/4551/dg?closeGroup=4551">Princess timanttikorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4552  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/story-of-love-timanttikorvakorut/4552/dg?closeGroup=4552">Story of Love timanttikorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4553  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/sno-of-sweden-korvakorut/4553/dg?closeGroup=4553">Snö of Sweden korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4555  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/ruusukulta-korvakorut/4555/dg?closeGroup=4555">Ruusukulta korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4558  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/muut-korvakorut/4558/dg?closeGroup=4558">Muut korvakorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2447 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/riipukset/2447/dg?closeGroup=2447">Riipukset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4518  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-riipukset/4518/dg?closeGroup=4518">Kaikki Riipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4568 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/timanttiriipukset/4568/dg?closeGroup=4568">Timanttiriipukset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid2525  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttiriipukset/2525/dg?closeGroup=2525">Timanttiriipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4569  open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/princess-timanttiriipukset/4569/dg?closeGroup=4569">Princess timanttiriipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4570  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/story-of-love-timanttiriipukset/4570/dg?closeGroup=4570">Story of Love timanttiriipukset</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2526  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultariipukset/2526/dg?closeGroup=2526">Kultariipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2527  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeariipukset/4733/dg?openGroup=4733">Hopeariipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2529  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terasriipukset/2529/dg?closeGroup=2529">Teräsriipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4603  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/rippiristit/4603/dg?closeGroup=4603">Rippiristit</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4519 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/rannekorut-ja-ranneketjut/4519/dg?closeGroup=4519">Rannekorut ja ranneketjut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4559  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-rannekorut-ja-ranneketjut/4559/dg?closeGroup=4559">Kaikki rannekorut ja ranneketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4563  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttirannekorut/4563/dg?closeGroup=4563">Timanttirannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4560  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-rannekorut/4560/dg?closeGroup=4560">Kultaiset rannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4562  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-rannekorut/4562/dg?closeGroup=4562">Hopeiset rannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4561  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/helmirannekorut/4561/dg?closeGroup=4561">Helmirannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4564  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terasrannekorut/4564/dg?closeGroup=4564">Teräsrannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4565  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/muut-rannekorut/4565/dg?closeGroup=4565">Muut rannekorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2448 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kaulakorut-ja-kaulaketjut/2448/dg?closeGroup=2448">Kaulakorut ja kaulaketjut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4521  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-kaulakorut-ja-kaulaketjut/4521/dg?closeGroup=4521">Kaikki kaulakorut ja kaulaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2538  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-kaulakorut-ja-kultaketjut/4143/dg?openGroup=4143">Kultaiset kaulakorut ja kultaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2537  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttikaulakorut/2537/dg?closeGroup=2537">Timanttikaulakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2539  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-kaulakorut-ja-hopeaketjut/2539/dg?closeGroup=2539">Hopeiset kaulakorut ja hopeaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2540  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/teraskaulakorut/2540/dg?closeGroup=2540">Teräskaulakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid3480  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/helmikaulakorut/3480/dg?closeGroup=3480">Helmikaulakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2742  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/riipusketjut/2742/dg?closeGroup=2742">Riipusketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4566  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/panssariketjut/4566/dg?closeGroup=4566">Panssariketjut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4127 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/timanttikorut/4127/dg?closeGroup=4127">Timanttikorut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4134  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timantit-ja-timanttikorut/4134/dg?closeGroup=4134">Timantit ja timanttikorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4138  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttisormukset/4138/dg?closeGroup=4138">Timanttisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4135  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttiriipukset/4135/dg?closeGroup=4135">Timanttiriipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4136  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttikorvakorut/4136/dg?closeGroup=4136">Timanttikorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4137  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttirannekorut/4137/dg?closeGroup=4137">Timanttirannekorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4941 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/laboratoriotimanttikorut/4941/dg?closeGroup=4941">Laboratoriotimanttikorut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4943  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-laboratoriotimanttikorut/4943/dg?closeGroup=4943">Kaikki laboratoriotimanttikorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4942  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/laboratoriotimanttisormukset/4942/dg?closeGroup=4942">Laboratoriotimanttisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid5027  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/laboratoriotimanttikorvakorut/5027/dg?closeGroup=5027">Laboratoriotimanttikorvakorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4128 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kultakorut/4128/dg?closeGroup=4128">Kultakorut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4140  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-kultakorut/4140/dg?closeGroup=4140">Kaikki kultakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4144  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-korvakorut/4144/dg?closeGroup=4144">Kultaiset korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4143  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-kaulakorut-ja-kultaketjut/4143/dg?closeGroup=4143">Kultaiset kaulakorut ja kultaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4294  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultariipukset/4294/dg?closeGroup=4294">Kultariipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4142  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-rannekorut/4142/dg?closeGroup=4142">Kultaiset rannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4594  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-riipusketjut/4594/dg?closeGroup=4594">Kultaiset riipusketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4145  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultasormukset/4145/dg?closeGroup=4145">Kultasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4141 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kultaiset-asusteet/4141/dg?closeGroup=4141">Kultaiset asusteet</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4525  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-asusteet/4525/dg?closeGroup=4525">Kultaiset asusteet</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid3115  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-rintakorut/3115/dg?closeGroup=3115">Kultaiset rintakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid3252  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-lavistyskorut/3252/dg?closeGroup=3252">Kultaiset lävistyskorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid3435  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultaiset-nilkkakorut-ja-nilkkaketjut/3435/dg?closeGroup=3435">Kultaiset nilkkakorut ja nilkkaketjut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																							</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4129 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/hopeakorut/4129/dg?closeGroup=4129">Hopeakorut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4146  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-hopeakorut/4146/dg?closeGroup=4146">Kaikki hopeakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4147  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-korvakorut/4147/dg?closeGroup=4147">Hopeiset korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4150  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-kaulakorut-ja-hopeaketjut/4150/dg?closeGroup=4150">Hopeiset kaulakorut ja hopeaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4733  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-riipukset/4733/dg?closeGroup=4733">Hopeiset riipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4149  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-riipusketjut/4149/dg?closeGroup=4149">Hopeiset riipusketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4151  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-rannekorut/4151/dg?closeGroup=4151">Hopeiset rannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4477  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeasormukset/4477/dg?closeGroup=4477">Hopeasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4153  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/korusetit-hopeiset-korusetit/4153/dg?closeGroup=4153">Korusetit, hopeiset korusetit</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4152 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/hopeiset-asusteet/4152/dg?closeGroup=4152">Hopeiset asusteet</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4571  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-asusteet/4571/dg?closeGroup=4571">Hopeiset asusteet</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4572  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-kalvosinnapit-ja-solmioneulat/4572/dg?closeGroup=4572">Hopeiset kalvosinnapit ja solmioneulat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4574  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-nilkkakorut-ja-nilkkaketjut/4574/dg?closeGroup=4574">Hopeiset nilkkakorut ja nilkkaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4575  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-rintakorut/4575/dg?closeGroup=4575">Hopeiset rintakorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid5168  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/uutta-verkkokaupassa-/5168/dg?closeGroup=5168">Uutta verkkokaupassa!</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4130 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/teraskorut/4130/dg?closeGroup=4130">Teräskorut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4154  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-teraskorut/4154/dg?closeGroup=4154">Kaikki teräskorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4156  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kirurginteras-korvakorut-ja-teraskorvakorut/4156/dg?closeGroup=4156">Kirurginteräs korvakorut ja teräskorvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4158  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/teraskaulakorut/4158/dg?closeGroup=4158">Teräskaulakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4157  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terasriipukset/4157/dg?closeGroup=4157">Teräsriipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4295  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terasrannekorut/4295/dg?closeGroup=4295">Teräsrannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4155  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terassormukset/4155/dg?closeGroup=4155">Terässormukset</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4704  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/titaanikorut/4704/dg?closeGroup=4704">Titaanikorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3708 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/miesten-korut/3708/dg?closeGroup=3708">Miesten korut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4520  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-miesten-korut/4520/dg?closeGroup=4520">Kaikki miesten korut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid3710  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-korvakorut/3710/dg?closeGroup=3710">Miesten korvakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid3712  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-kaulakorut-ja-kaulaketjut/3712/dg?closeGroup=3712">Miesten kaulakorut ja kaulaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid3713  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-rannekorut/3713/dg?closeGroup=3713">Miesten rannekorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid3714  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kalvosinnapit-ja-solmioneulat/3714/dg?closeGroup=3714">Kalvosinnapit ja solmioneulat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4576 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/miesten-riipukset/4576/dg?closeGroup=4576">Miesten riipukset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid3711  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-riipukset/3711/dg?closeGroup=3711">Miesten riipukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4567  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/suomileijona-korut-ja-riipukset/4567/dg?closeGroup=4567">Suomileijona korut ja riipukset</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																							</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2560 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/asusteet/2560/dg?closeGroup=2560">Asusteet</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4547  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-asusteet/4547/dg?closeGroup=4547">Kaikki asusteet</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2561  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kalvosinnapit-ja-solmioneulat/2561/dg?closeGroup=2561">Kalvosinnapit ja solmioneulat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2562  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/rintakorut-ja-rintaneulat/2562/dg?closeGroup=2562">Rintakorut ja rintaneulat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid5077  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/lyyra/5077/dg?closeGroup=5077">Lyyra</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2450  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/nilkkakorut-ja-nilkkaketjut/2450/dg?closeGroup=2450">Nilkkakorut ja nilkkaketjut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4131  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/pukukorut/4131/dg?closeGroup=4131">Pukukorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2974  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/korusetit/2974/dg?closeGroup=2974">Korusetit</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3125  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/lavistyskorut/3125/dg?closeGroup=3125">Lävistyskorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4546  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/helmikorut/4546/dg?closeGroup=4546">Helmikorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4670  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hammaskorut/4670/dg?closeGroup=4670">Hammaskorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid4395 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/sormukset/4395/dg?closeGroup=4395">Sormukset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4536  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-sormukset/4536/dg?closeGroup=4536">Kaikki sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4577 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/vihkisormukset/4577/dg?closeGroup=4577">Vihkisormukset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4535  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/vihkisormukset/4535/dg?closeGroup=4535">Vihkisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4578  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/princess-sormukset/4578/dg?closeGroup=4578">Princess sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4579  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/story-of-love-sormukset/4579/dg?closeGroup=4579">Story of Love sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4582  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/vihkisormukset-keltakulta/4582/dg?closeGroup=4582">Vihkisormukset keltakulta</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4583  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/vihkisormukset-valkokulta/4583/dg?closeGroup=4583">Vihkisormukset valkokulta</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4584 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kihlasormukset/4584/dg?closeGroup=4584">Kihlasormukset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4537  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kihlasormukset/4537/dg?closeGroup=4537">Kihlasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4585  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/aumore-sormukset/1223/dg?openGroup=1223">AuMore sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4586  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/schalins-sormukset/676/dg?openGroup=676">Schalins sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4587  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeiset-kihlasormukset/4587/dg?closeGroup=4587">Hopeiset kihlasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4588  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-kihlasormukset/4588/dg?closeGroup=4588">Miesten kihlasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4589  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kihlasormukset-valkokulta/4589/dg?closeGroup=4589">Kihlasormukset valkokulta</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4591  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kihlasormukset-keltakulta/4591/dg?closeGroup=4591">Kihlasormukset keltakulta</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4590  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kihlasormukset-titaani/4590/dg?closeGroup=4590">Kihlasormukset titaani</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2912  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/timanttisormukset/4138/dg?openGroup=4138">Timanttisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4927  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/laboratoriotimanttisormukset/4927/dg?closeGroup=4927">Laboratoriotimanttisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2496  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultasormukset/4145/dg?openGroup=4145">Kultasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4592  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/valkokultasormukset/4592/dg?closeGroup=4592">Valkokultasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2497  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopeasormukset/4477/dg?openGroup=4477">Hopeasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3289  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/titaanisormukset/3289/dg?closeGroup=3289">Titaanisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2498  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terassormukset/2498/dg?closeGroup=2498">Terässormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3709  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-sormukset/3709/dg?closeGroup=3709">Miesten sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3024  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kantasormukset/3024/dg?closeGroup=3024">Kantasormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4593  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/ruusukulta-sormukset/4593/dg?closeGroup=4593">Ruusukulta sormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5308  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/halosormukset/5308/dg?closeGroup=5308">Halosormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5309  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/rivisormukset/5309/dg?closeGroup=5309">Rivisormukset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5310  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/syleilija-sormukset/5310/dg?closeGroup=5310">Syleilijä sormukset</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid4105 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kellot-ja-rannekellot/4105/dg?closeGroup=4105">Kellot ja rannekellot</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4110  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-kellot-ja-rannekellot/4110/dg?closeGroup=4110">Kaikki kellot ja rannekellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2459  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/miesten-kellot/2459/dg?closeGroup=2459">Miesten kellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2458  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/naisten-kellot/2458/dg?closeGroup=2458">Naisten kellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2460  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/lasten-kellot/2460/dg?closeGroup=2460">Lasten kellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4650  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/heratyskellot/4650/dg?closeGroup=4650">Herätyskellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4667  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/seinakellot/4667/dg?closeGroup=4667">Seinäkellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4115 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kellotyypit/4115/dg?closeGroup=4115">Kellotyypit</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4159  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/sukelluskellot-ja-sukeltajakellot/4159/dg?closeGroup=4159">Sukelluskellot ja Sukeltajakellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4160  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/automaattikellot/4160/dg?closeGroup=4160">Automaattikellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4161  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/inttikellot-ja-armeijakellot/4161/dg?closeGroup=4161">Inttikellot ja armeijakellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4162  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/digitaalikellot/4162/dg?closeGroup=4162">Digitaalikellot</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																							</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid4107 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/lahjat-ja-lahjatavarat/4107/dg?closeGroup=4107">Lahjat ja lahjatavarat</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4349  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-lahjatavarat/4349/dg?closeGroup=4349">Kaikki lahjatavarat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4750 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kummilahjat-ja-kastelahjat/4750/dg?closeGroup=4750">Kummilahjat ja kastelahjat</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4760  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-kummilahjat-ja-kastelahjat/4760/dg?closeGroup=4760">Kaikki Kummilahjat ja kastelahjat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid701  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kummilusikat/701/dg?closeGroup=701">Kummilusikat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4751  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kastekehykset-ja-kastealbumit/4751/dg?closeGroup=4751">Kastekehykset ja kastealbumit</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2684  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/saastopossut/2684/dg?closeGroup=2684">Säästöpossut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid2685  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kastesormukset-kastehelmet-ja-kastekorut/2685/dg?closeGroup=2685">Kastesormukset, kastehelmet ja kastekorut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid694 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/aterimet/694/dg?closeGroup=694">Aterimet</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid4757  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kaikki-aterimet/4757/dg?closeGroup=4757">Kaikki aterimet</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid695  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/hopea-aterimet/695/dg?closeGroup=695">Hopea-aterimet</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid697  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/terasaterimet/697/dg?closeGroup=697">Teräsaterimet</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4752  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/korurasiat-korutelineet-ja-korupuut/4752/dg?closeGroup=4752">Korurasiat, korutelineet ja korupuut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4753  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/joulukoristeet/4753/dg?closeGroup=4753">Joulukoristeet</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4754  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/valokuvakehykset-ja-valokuva-albumit/4754/dg?closeGroup=4754">Valokuvakehykset ja valokuva-albumit</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4755  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kynttilanjalat-ja-tuikkukipot/4755/dg?closeGroup=4755">Kynttilänjalat ja tuikkukipot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2306  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/maljakot/2306/dg?closeGroup=2306">Maljakot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4756  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kristallit-ja-kristallilasit/4756/dg?closeGroup=4756">Kristallit ja kristallilasit</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4758  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/keittio-ja-kattaus/4758/dg?closeGroup=4758">Keittiö ja kattaus</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4759  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/sisustus/4759/dg?closeGroup=4759">Sisustus</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid707  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/samppanjalasit-ja-taskumatit/707/dg?closeGroup=707">Samppanjalasit ja taskumatit</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid708  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/korttilompakot-ja-korttikotelot/708/dg?closeGroup=708">Korttilompakot ja korttikotelot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid709  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/avaimenperat/709/dg?closeGroup=709">Avaimenperät</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid1305 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/juhlat/1305/dg?closeGroup=1305">Juhlat</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1306  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kihlajaiset/1306/dg?closeGroup=1306">Kihlajaiset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1307  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/ristiaiset-nimiaiset/1307/dg?closeGroup=1307">Ristiäiset / nimiäiset</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1311  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/rippijuhlat/1311/dg?closeGroup=1311">Rippijuhlat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1329 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/valmistujaiset/1329/dg?closeGroup=1329">Valmistujaiset</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4663  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/valmistujaislahjat/4663/dg?closeGroup=4663">Valmistujaislahjat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4664  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/valmistujaislahjat-naiselle/4664/dg?closeGroup=4664">Valmistujaislahjat naiselle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4665  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/valmistujaislahjat-miehelle/4665/dg?closeGroup=4665">Valmistujaislahjat miehelle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4897  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/ylioppilaslahja-tytolle/4897/dg?closeGroup=4897">Ylioppilaslahja tytölle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel4 gid4898  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/ylioppilaslahja-pojalle/4898/dg?closeGroup=4898">Ylioppilaslahja pojalle</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid3653  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/paasiainen/3653/dg?closeGroup=3653">Pääsiäinen</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4632 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/haat/4632/dg?closeGroup=4632">Häät</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1321  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/haakorut-morsiamelle/1321/dg?closeGroup=1321">Hääkorut morsiamelle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1322  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/haakorut-sulhaselle/1322/dg?closeGroup=1322">Hääkorut sulhaselle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1323  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kiitoslahjat-kaasolle-ja-bestmanille/1323/dg?closeGroup=1323">Kiitoslahjat kaasolle ja bestmanille</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1325  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/huomenlahjat/1325/dg?closeGroup=1325">Huomenlahjat</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid1320  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/haalahjat/1320/dg?closeGroup=1320">Häälahjat</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2186  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/isanpaiva/2186/dg?closeGroup=2186">Isänpäivä</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid2701  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/aitienpaiva/2701/dg?closeGroup=2701">Äitienpäivä</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5204 hassub open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/joululahjavinkkeja/5204/dg?closeGroup=5204">Joululahjavinkkejä</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid5205  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/joululahja-miehelle/5205/dg?closeGroup=5205">Joululahja miehelle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid5206  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/joululahja-naiselle/5206/dg?closeGroup=5206">Joululahja naiselle</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel3 gid5207  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/joululahja-lapselle/5207/dg?closeGroup=5207">Joululahja lapselle</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																							</ul>
+					</li><!--closing-->
+					
+																																						 				 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid3919  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/uutuudet-/3919/dg?closeGroup=3919&orderby=price&order=desc">Uutuudet!</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid2184  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/korujen-puhdistus/2184/dg?closeGroup=2184">Korujen puhdistus</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid1224  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/kultajousen-lahjakortti/1224/dg?closeGroup=1224">Kultajousen lahjakortti</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid5026  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/lasten-korut-ja-kellot/5026/dg?closeGroup=5026">Lasten korut ja kellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid4785 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/kampanjat/4785/dg?closeGroup=4785">Kampanjat</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5390  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/saastopaivat-2025/5390/dg?closeGroup=5390">Säästöpäivät 2025</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																							</ul>
+					</li><!--closing-->
+					
+																																						 				 								
+								
+																				
+				<li class="sm-menu groupTreeLevel0 gid1453 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/outlet/1453/dg?closeGroup=1453&orderby=price&order=desc">Outlet</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid4657 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/outlet-korut/4657/dg?closeGroup=4657">Outlet Korut</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4933  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-kaikki-korut/4933/dg?closeGroup=4933">Outlet kaikki korut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4655  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-timanttikorut/4655/dg?closeGroup=4655">Outlet Timanttikorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4654  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-kultakorut/4654/dg?closeGroup=4654">Outlet Kultakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4024  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-hopeakorut/4024/dg?closeGroup=4024">Outlet Hopeakorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4658  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-teraskorut-ja-titaanikorut/4658/dg?closeGroup=4658">Outlet Teräskorut ja Titaanikorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4659  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-pukukorut/4659/dg?closeGroup=4659">Outlet Pukukorut</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3973  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-kalevala/3973/dg?closeGroup=3973">Outlet Kalevala</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4832  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-lumoava/4832/dg?closeGroup=4832">Outlet Lumoava</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5010  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-swarovski/5010/dg?closeGroup=5010">Outlet Swarovski</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+								
+																				
+				<li class="sm-menu groupTreeLevel1 gid1482 hassub open ">
+					<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="/fi/outlet-kellot/1482/dg?closeGroup=1482">Outlet Kellot</a>
+				
+																	
+								
+					<ul class="kj-dropdown-menu">
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4939  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-kaikki-kellot/4939/dg?closeGroup=4939">Outlet kaikki kellot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3724  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-boss/3724/dg?closeGroup=3724">Outlet Boss</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3725  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-casio/3725/dg?closeGroup=3725">Outlet Casio</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5006  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-calvin-klein/5006/dg?closeGroup=5006">Outlet Calvin Klein</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5325  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-certina/5325/dg?closeGroup=5325">Outlet Certina</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3726  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-citizen/3726/dg?closeGroup=3726">Outlet Citizen</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid4969  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-gant/4969/dg?closeGroup=4969">Outlet Gant</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3728  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-ghw/3728/dg?closeGroup=3728">Outlet GHW</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3729  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-leijona/3729/dg?closeGroup=3729">Outlet Leijona</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3732  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-seiko/3732/dg?closeGroup=3732">Outlet Seiko</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid5392  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-tissot/5392/dg?closeGroup=5392">Outlet Tissot</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3733  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-tommy-hilfiger/3733/dg?closeGroup=3733">Outlet Tommy Hilfiger</a>
+				
+																	
+									</li>
+																											 								
+								
+																				
+				<li class="sm-menu groupTreeLevel2 gid3734  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-triwa/3734/dg?closeGroup=3734">Outlet TRIWA</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																																						 								
+				  								
+																				
+				<li class="sm-menu groupTreeLevel1 gid1577  open ">
+					<a class="kj-dropdown-toggle " data-toggle="kj-dropdown" href="/fi/outlet-lahjatavarat-ja-muut/1577/dg?closeGroup=1577">Outlet Lahjatavarat ja muut</a>
+				
+																	
+									</li>
+					
+																	</ul>
+					</li><!--closing-->
+					
+																	 						<!------------------------------------------------------------------------------------------------------------------------>	
+							<!-- START PAGES -->
+						 <li  class="groupTreeLevel0 gid open">
+							<a class="" data-toggle="kj-dropdown" href="/fi/info/myymalat">Myymälät</a>
+						</li>
+						<!-- <li  class="groupTreeLevel0 gid open">
+							<a class="" data-toggle="kj-dropdown" href="/fi/info/outlet-kiinni-info">Outlet</a>
+						</li>-->
+						<li  class="groupTreeLevel0 gid open">
+								<a target="_blank" class="" data-toggle="kj-dropdown" href="https://view.creator.taiqa.com/library/kultajousi">Kuvasto</a> 
+						</li>
+							
+						<li  class="groupTreeLevel0 gid3539 hassub open ">
+							<a class="kj-dropdown-toggle disabled" data-toggle="kj-dropdown" href="#">Info</a>
+							<ul class="kj-dropdown-menu">
+								<li  class="groupTreeLevel1 open ">
+									<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/info/tilaa_uutiskirje_2015">Tilaa uutiskirje</a> 
+								</li>
+								<li  class="groupTreeLevel1  open ">
+									<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/yritysmyynti">Yritysmyynti</a>
+								</li>
+								<li  class="groupTreeLevel1 open ">
+									<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/info/asiakaspalvelu">Asiakaspalvelu</a>
+								</li>
+								<li  class="groupTreeLevel1 open ">
+									<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/info/arvoasiakkuus">Arvo-asiakkuus</a> 
+								</li>
+								<li  class="groupTreeLevel1 open ">
+									<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/info/tapahtumat">Tapahtumat</a> 
+								</li>
+							</ul>
+						</li>
+														<li  class="groupTreeLevel10  open ">
+									<a class="kj-dropdown-toggle" data-toggle="kj-dropdown" href="/fi/yritysmyynti">Yritysmyynti</a>
+								</li>
+						
+						
+						
+						<!-- END PAGES -->
+						<!------------------------------------------------------------------------------------------------------------------------->
+																							
+				</ul>
+
+            <!-- Right nav -->
+        </nav>
+<div class="clearfix visible-xs-block">
+	
+			<!--<a href="https://www.kultajousi.fi/fi/ystavanpaiva/4853/dg?closeGroup=4853"><img src="/img/Etusivu_minibanneri/Ystis_2022_500x200_mobiili.jpg"></a>-->
+			<span class="dyn-ylabanneri"><p><a href="https://www.kultajousi.fi/fi/saastopaivat-2025/5390/dg?closeGroup=5390"><img src="https://www.kultajousi.fi/img/KJ25_S&auml;&auml;st&ouml;p&auml;iv&auml;t_kev&auml;t/KJ25_S&auml;&auml;st&ouml;p&auml;iv&auml;t_kev&auml;t_500x200_mobile.jpg" alt="" /></a></p>
+<div id="mcePasteBin" style="position: absolute; top: 0px; left: 0; background: red; width: 1px; height: 1px; overflow: hidden;" contenteditable="false">
+<div contenteditable="true">X</div>
+</div></span>
+			<style>.dyn-ylabanneri p{display:inline;}</style>
+		</div>
+        <div class="row  visible-xs-block">
+            <div class="col-md-12">
+                <form class="haku" method="get" action="/fi/tuotteet/hakutulokset">
+     <input type="text" name="q" placeholder="Hae tuotteita, tuotemerkkejä, lahjaideoita">
+      	<input type="hidden" value="created" name="orderby">
+	<input type="hidden" value="desc" name="order">
+      	<button class="button" type="submit" title="Hae">
+		<i class="fa fa-search" aria-hidden="true"></i>
+	</button>
+</form>            </div>		
+	<div style="padding-top: 10px;" class="col-sm-4 col-xs-4"><a href="/fi/uutuudet-/3919/dg?closeGroup=3919&amp;orderby=price&amp;order=desc"><img src=/img/Etusivu_minibanneri/mobiili-napit-uutuudet.jpg></a></div>
+	<div style="padding-top: 10px;" class="col-sm-4 col-xs-4"><a href="/fi/kaikki-sormukset/4536/dg?closeGroup=4536"><img src=/img/Etusivu_minibanneri/mobiili-napit-sormukset.jpg></a></div>
+	<div style="padding-top: 10px;" class="col-sm-4 col-xs-4"><a href="/fi/kaikki-korvakorut-ja-korvikset/4517/dg?closeGroup=4517"><img src=/img/Etusivu_minibanneri/mobiili-napit-korvakorut.jpg></a></div>
+	<br></br>
+	<div style="margin-bottom: 10px;" >
+	<div style="padding-top: 10px;" class="col-sm-4 col-xs-4"><a href="/fi/kaikki-kaulakorut-ja-kaulaketjut/4521/dg?closeGroup=4521"><img src=/img/Etusivu_minibanneri/mobiili-napit-kaulakorut.jpg></a></div>
+	<div style="padding-top: 10px;" class="col-sm-4 col-xs-4"><a href="/fi/kaikki-rannekorut-ja-ranneketjut/4559/dg?closeGroup=4559"><img src=/img/Etusivu_minibanneri/mobiili-napit-rannekorut.jpg></a></div>
+	<div style="padding-top: 10px;" class="col-sm-4 col-xs-4"><a href="/fi/tuotteet/fi/kaikki-kellot-ja-rannekellot/4110/dg?closeGroup=4110"><img src=/img/Etusivu_minibanneri/mobiili-napit-kellot.jpg></a></div>
+	</div>																																																																																																																										  																																																																																		  																																										
+        </div>
+        <p class="row  visible-xs-block"></p>	
+    </div>
+</div>
+
+   <!--megamenu loppuu-->
+     </div>
+
+		<!-- boostrap main container -->
+		<div class="container products-page">
+			<div class="row white-background">
+				<!-- sidebar -->
+				<div class="col-md-3 col-sm-4 submenu hidden-xs">
+						
+	<ul id="side-menu" class="metismenu">
+	
+	<!--<li class="groupTreeLevel0">
+		<a class="has-arrow" href="https://www.kultajousi.fi/fi/info/tuotemerkit">Tuotemerkit</a>-->
+	 	 		 		  	 			 		  	 			 		
+	 		 			
+			
+	 		 		  	 			 		  	 			 		
+	 			 					
+			<li class="groupTreeLevel0 hassub  ">
+									<a class="has-arrow" aria-expanded="false"  href="/fi/info/tuotemerkit?openGroup=307">Tuotemerkit </a> 
+										</li>
+						
+			 			
+			
+	 		 		  	 			 		  	 			 		
+	 		 			
+			
+	 	 	 	<!-- </li>-->
+		
+	
+	
+													
+							<li class="groupTreeLevel0 hassub  ">
+				<a class="has-arrow" aria-expanded="false"  href="/fi/tuotteet/4104/dg?openGroup=4104">Tuotteet </a> 
+						
+					</li>
+		 														
+							<li class="groupTreeLevel0 hassub  ">
+				<a class="has-arrow" aria-expanded="false"  href="/fi/outlet/1453/dg?openGroup=1453&orderby=price&order=desc">Outlet </a> 
+						
+					</li>
+				 			
+
+		
+
+				
+			    </ul>
+
+	
+	
+
+				</div>
+				<!-- main content-->
+				<div class="col-md-9 col-sm-8 col-xs-12">
+											
+			<script>
+	window.dataLayer = window.dataLayer || [];
+	dataLayer.push({
+	 'event': 'productDetailView',
+	 'ecommerce': {
+	  'detail': {
+	   'products': [{
+	    'name': 'Mood Charms ranneketju',
+	    'id': '_20007828',
+	    'price': '39.90'
+	    }]
+	   }
+	  }
+	});
+	</script> 
+		
+		<!-- product info -->
+	<script>var maintain_rem_productlist=1;</script>
+	<div class="row white-background">
+	   <div class="col-xs-12">
+								<ol class="breadcrumb">
+			<li><a href="/fi/">Etusivu</a></li>
+														</ol>
+						<ul class="share-buttons">
+ <li><a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.kultajousi.fi&t=" title="Share on Facebook" target="_blank" onclick="window.open('https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(document.URL) + '&t=' + encodeURIComponent(document.URL)); return false;"><img alt="Share on Facebook" src="/themes/global/pic/social_flat_rounded_rects_svg/Facebook.svg"></a></li>
+ <li><a href="https://twitter.com/intent/tweet?source=https%3A%2F%2Fwww.kultajousi.fi&text=:%20https%3A%2F%2Fwww.kultajousi.fi" target="_blank" title="Tweet" onclick="window.open('https://twitter.com/intent/tweet?text=' + encodeURIComponent(document.title) + ':%20'  + encodeURIComponent(document.URL)); return false;"><img alt="Tweet" src="/themes/global/pic/social_flat_rounded_rects_svg/Twitter.svg"></a></li>
+ <li><a href="http://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.kultajousi.fi&description=" target="_blank" title="Pin it" onclick="window.open('http://pinterest.com/pin/create/button/?url=' + encodeURIComponent(document.URL) + '&description=' +  encodeURIComponent(document.title)); return false;"><img alt="Pin it" src="/themes/global/pic/social_flat_rounded_rects_svg/Pinterest.svg"></a></li>
+</ul>
+			
+			<h1 >Mood Charms ranneketju </h1>
+			<p class="tuotenro">
+
+				<strong> Tuotenumero:</strong> _20007828
+			</p>
+<!--kampanjahuom-->
+<!--end kampanjahuom-->
+		</div>
+	</div>
+	<div class="row white-background">
+		<!-- nostoja -->
+		<div class="col-md-6 col-xs-12 productimageslightbox">
+			<a href="https://www.kultajousi.info/images/_20007828_z.jpg" title="Mood Charms ranneketju" class="product-image-link">
+			<img class="product-image" id="main-product-image" onerror="this.src='https://www.kultajousi.fi/img/ei_kuvaa.png'" src="https://www.kultajousi.info/images/_20007828_z.jpg" alt="Mood Charms ranneketju" />
+		</a>
+		<div class="row productimagesthumbs">
+		<!-- kuvalaskenta:  workspace.admin/sse.html/pics/transparent.gif JA $math.toNumber($product.picture1URL).intValue() -->
+					</div>		<!------------------------------------Yhteensopivat--------------------------------------------------->
+		<script type="text/javascript" src="https://cdn.jsdelivr.net/jquery.slick/1.6.0/slick.min.js"></script>
+		<div id="slick_ys" class="col-md-12 col-md-12 col-xs-12 tuotekortti yhteensopivat-tuotteet">
+															<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20007501' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20007501').attr('src', '/fi/tuotteet/yhteensopivat?y=_20007501');
+						});
+					</script>
+																							<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20009559' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20009559').attr('src', '/fi/tuotteet/yhteensopivat?y=_20009559');
+						});
+					</script>
+																<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20074312' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20074312').attr('src', '/fi/tuotteet/yhteensopivat?y=_20074312');
+						});
+					</script>
+																<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20074313' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20074313').attr('src', '/fi/tuotteet/yhteensopivat?y=_20074313');
+						});
+					</script>
+																<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20083826' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20083826').attr('src', '/fi/tuotteet/yhteensopivat?y=_20083826');
+						});
+					</script>
+																<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20009332' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20009332').attr('src', '/fi/tuotteet/yhteensopivat?y=_20009332');
+						});
+					</script>
+																<!--tuotteen alt-kentästä-->
+					<iframe style="display:none;" id='ifr__20009480' src='' /></iframe>
+					<script>
+						$(function(){
+							$('#ifr__20009480').attr('src', '/fi/tuotteet/yhteensopivat?y=_20009480');
+						});
+					</script>
+													
+		
+		</div>
+<!------------------------------------.Yhteensopivat--------------------------------------------------->
+		</div>
+		<div class="col-md-6 col-xs-12 tuotekortti">
+
+			<p>Hopeinen Mood Charms ranneketju koostuu toisiisa liitetyistä ovaaleista. Ketjuun pystyy keräilemään pikalukollisia riipuksia. Riipuksista löytyy paljon erilaisia vaihtoehtoja, joista voi valita itselleen mieluisat. Ketjua on saatavana kahdessa pituudessa, 19 cm ja 21 cm. Rannekorun pituutta on helppo säätää, sillä lukon voi kiinnittää mihin tahansa ketjun lenkeistä.</p>
+
+			
+
+
+<!-- nämä stylet siirretään \themes\bootstrap\css\style.css fileeseen kun valmista -->							
+<style>
+html {
+    scroll-behavior: smooth;
+}
+.ShowHide a {
+	color: #ffff00 !important;
+	text-decoration: none;
+}
+.sale-price-striked {
+	color: #cd4844;
+	font-size: 0.8em;
+	text-decoration: line-through;
+	display: inline-block;
+}
+.sale-price-outlet{
+	background-color: #ffcc09;
+	padding: 6px 8px 6px 8px;
+	border-color:#ffcc09;
+	border-width: 0px;
+	border-style: groove;
+}
+.vip-customer-price {
+	color: #ea18d3;
+	display: inline-block;
+}
+.vip-customer-price-others {
+	color: #ea18d3;
+	font-size: 0.8em;
+	display: inline-block;
+}
+.price-grid-container {
+  display: grid;
+  grid-template-columns: 200px 160px;
+  padding-top: 15px;
+}
+.price-grid-item {
+	font-size: 2.7rem;
+	font-weight: bold;
+}
+.price-grid-item-price {
+	font-size: 0.7em;
+	display: inline-block;
+} 
+.label-price-grid-item {
+  text-align: left;
+  padding-top: 10px;
+  font-size: 0.7em;
+}
+.price-grid-tutustu { 
+  padding-left:4px;
+}
+
+/* The Modal (background) */
+.modal {
+  display: none; /* Hidden by default */
+  position: fixed; /* Stay in place */
+  z-index: 1; /* Sit on top */
+  padding-top: 100px; /* Location of the box */
+  left: 0;
+  top: 0;
+  width: 100%; /* Full width */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scroll if needed */
+  background-color: rgb(0,0,0); /* Fallback color */
+  background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+}
+
+/* Modal Content */
+.modal-content {
+  background-color: #fefefe;
+  margin: auto;
+  padding: 20px;
+  border: 1px solid #888;
+  width: 80%;
+}
+
+/* The Close Button */
+.close {
+  color: #aaaaaa;
+  float: right;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.close:hover,
+.close:focus {
+  color: #000;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+</style>	
+ 			
+																																																																					 			
+						
+						
+										<p class="hinta">
+					<link href="https://netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet">
+					<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
+					 														<div class="price-grid-item"><span class="base-price">39,90 €</span></div>
+									
+				</p>
+				<!-- 19.11.2024 Replaced with new version 	
+				<p class="hinta">
+												<link href="https://netdna.bootstrapcdn.com/font-awesome/3.2.1/css/font-awesome.css" rel="stylesheet">
+							<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css">
+											
+							<div class="price-grid-item"><span class="base-price">39,90 €</span></div>
+									
+				</p>
+				-->
+			 			<!--<p class="">
+				<a class="cartlink_kj" href="tuote.html">Lisää ostoskoriin</a>
+
+
+			</p>-->
+			
+<script>
+	// Get the modal
+	var modal1 = document.getElementById("modalAlin");
+	var modal2 = document.getElementById("modalNorm");
+
+	// Get the button that opens the modal
+	var btn1 = document.getElementById("modalButtonAlin");
+	var btn2 = document.getElementById("modalButtonNorm");
+
+	// Get the <span> element that closes the modal
+	var span1 = document.getElementsByClassName("close")[0];
+	var span2 = document.getElementsByClassName("close")[1];
+
+	// When the user clicks the button, open the modal 
+	btn1.onclick = function() {
+	  modal1.style.display = "block";
+	}
+	btn2.onclick = function() {
+	  modal2.style.display = "block";
+	}
+
+	// When the user clicks on <span> (x), close the modal
+	span1.onclick = function() {
+	  modal1.style.display = "none";
+	}
+	span2.onclick = function() {
+	  modal2.style.display = "none";
+	}
+
+	// When the user clicks anywhere outside of the modal, close it
+	window.onclick = function(event) {
+	  if (event.target == modal1) {
+	    modal1.style.display = "none";
+	  }
+	  if (event.target == modal2) {
+	    modal2.style.display = "none";
+	  }
+	}
+</script>	
+			
+			<div style="margin-bottom: 5px;" >
+<!-- Klarna placement -->
+    <klarna-placement id="kj-klarna-badge"
+    data-key="credit-promotion-badge"
+    data-locale="fi-FI"
+    data-purchase-amount="3990"
+></klarna-placement>
+<!-- end Placement -->
+</div>
+			<div class="napit">
+								<form  action="/fi/tuotteet/tuote/_20007828/mood-charms-ranneketju" method="post">
+					<input type="hidden" name="action" value="cart-add" />
+					<input type="hidden" name="itemCode" value="_20007828" />
+										<div class="napit">
+						<label>Valitse pituus:</label> 
+						<div class="input">
+							<select required class="optio_select" name="optionsValitse pituus:">
+								<option data-priceval='3990'  value="">Valitse pituus:</option>
+																<option data-priceval='3990' value="19,0">19,0 : 39,90 €</option>
+																<option data-priceval='3990' value="21,0">21,0 : 39,90 €</option>
+															</select><span class="is-ok"></span>
+							<script>
+							try{
+								let prodopts = document.querySelector('.napit .optio_select');
+								if(prodopts){
+									prodopts.addEventListener('change',function(e){
+										let klarnaprice=document.querySelector('klarna-placement[data-purchase-amount]');
+										if(klarnaprice){
+											klarnaprice.dataset.purchaseAmount = this.selectedOptions[0].dataset.priceval;
+										}
+									})
+								}
+							
+							} catch(e){console.log('virhe:'+e.message)}
+							</script>
+																												</div>
+					</div>
+										 					<div class="napit">
+
+						<div class="input">
+							<input class="span1" name="quantity" type="hidden" value="1"  />
+						</div>
+					</div>
+					<div class="napit">
+					<style>
+						.cart-button-replacement {
+						background-color: #ffb555;
+						white-space: normal;
+						color: black;
+						line-height: 2.3rem;
+						padding: 6px;
+						}
+					</style>
+					
+													<button type="submit" class="cartlink_kj" >Lisää koriin</button>
+											</div>
+					
+										
+				</form> 
+								<!--speksit siirretty tähän-->
+<div class="row">
+				<div class="col-md-12 col-xs-12 ">
+					<table class="tuote-data">
+						<tbody>
+															<tr>
+																	<td><strong>Tuotemerkki: </strong></td><td><a href="https://www.kultajousi.fi/fi/mood/2170/dg?openGroup=2170"target="_blank">Mood</a></</td>		
+																</tr>
+																					<tr>
+								<td><strong>Tuote:</strong></td>
+								<td>Hopeinen ranneketju</td>
+							</tr>
+																													<tr>
+									<td><strong>Materiaali:</strong></td>
+									<td>925 hopeaa</td>
+								</tr>		
+																						<tr>
+									<td><strong>Malli:</strong></td>
+									<td>Keräilyranneketju</td>
+								</tr>		
+														
+							
+														
+																																																	
+																													<tr>
+									<td><strong>Ketjun pituus (cm):</strong></td>
+									<td>19 / 21</td>
+								</tr>			
+																													<tr>
+									<td><strong>Leveys (mm):</strong></td>
+									<td>5</td>
+								</tr>			
+																																			
+																					<tr>
+								<td><strong>Tuotteen alin hinta:</strong></td>
+								<td>39,90 € </td>
+							</tr>
+														
+						</tbody>
+					</table>
+
+				</div>
+			</div>				
+				
+				
+							</div>
+						<div class="toimkuluinfo" style="margin: 2rem 0;">
+					<div class="koodi">
+<p style="text-align: center;"><a href="https://www.kultajousi.fi/fi/kaikki-korut/4126/dg?closeGroup=4126"><strong>Toimitus 0 &euro; v&auml;h. 50 &euro; tilauksiin Postiin ja Postin noutopisteisiin.<br /></strong></a></p>
+</div>
+					<br>
+					<p>Vaihto- ja palautusoikeus 30 p&auml;iv&auml;&auml; verkkokauppatilauksiin.</p>
+<div>-25% <a href="https://www.kultajousi.fi/fi/timantit-ja-timanttikorut/4134/dg?closeGroup=4134">timanttikoruista</a>&nbsp;kun ostat yli 500&euro; koodilla&nbsp;<strong>25TIMANTTI</strong></div>
+<div>10 &euro; alennus v&auml;h. 50 &euro; ostoksesta koodilla&nbsp;<strong>10KJETU</strong></div>
+<div>25 &euro; alennus v&auml;h. 100 &euro; ostosta koodilla&nbsp;<strong>25KJETU</strong></div>
+<div>50 &euro; alennus v&auml;h. 300 &euro; ostosta koodilla&nbsp;<strong>50KJETU</strong></div>
+<div><a href="https://www.kultajousi.fi/fi/saastopaivat-2025/5390/dg?closeGroup=5390">Lue lis&auml;&auml;!</a></div>
+					<br>
+					
+					</div>
+			<div class=" optiot">
+
+				
+			</div>
+
+
+		</div>
+	<div id="yhsop-title" style="clear:both;"></div>
+			<div id="yhteensop"></div>
+			
+			<script>
+				document.getElementById('yhteensop').innerHTML="";
+				
+				function doYplist(codes){
+					for(var i=0;i<codes.length;i++){
+						if(document.getElementById('ifr_'+codes[i])===null){
+							var ifrmember=document.createElement('iframe');
+							ifrmember.id='ifr_'+codes[i];
+							ifrmember.style='display:none'
+							ifrmember.src='/fi/tuotteet/yhteensopivat?y='+codes[i];
+							document.getElementById("slick_ys").appendChild(ifrmember);
+						}
+					}
+				}
+			
+				function ypt(ifr,content){
+					if($('#yp_'+ifr).length==0){
+						if(ifr != '_20007828'){
+							document.getElementById('yhsop-title').innerHTML='<h4>Yhteensopivat tuotteet:</h4>';
+							var lohko=document.createElement('div');
+							lohko.id='yp_'+ifr;
+							lohko.className="col-lg-6 col-md-12 col-sm-12 col-xs-12 lohko";
+							lohko.innerHTML+=content;
+							document.getElementById("yhteensop").appendChild(lohko);
+						}
+					}
+				}
+				
+				$( window ).on( "load",function(){
+				setTimeout(() => { 
+				console.log('init slick');
+				$("#yhteensop").slick({
+            autoplay: false,
+            arrows: true,
+            slidesToShow: 5,
+            slidesToScroll: 5,
+            infinite: true,
+            autoplaySpeed: 5000,
+            variableWidth: false,
+            prevArrow:'<button type="button" class="slick-prev"></button>',
+            nextArrow:'<button type="button" class="slick-next"></button>',
+            responsive: [
+                {
+                    breakpoint: 992,
+                    settings: {
+                        slidesToShow: 3,
+                        slidesToScroll: 3,
+                        infinite: true,
+                        dots: false,
+                        arrows: true
+                    }
+                },
+                {
+                    breakpoint: 768,
+                    settings: {
+                        slidesToShow: 3,
+                        slidesToScroll: 3,
+                        arrows: true
+                    }
+                }, {
+                    breakpoint: 440,
+                    settings: {
+                        slidesToShow: 2,
+                        slidesToScroll: 2,
+                        arrows: true
+                    }
+                }
+            ]
+
+        });
+		}, 1500);
+		});
+       
+			</script>
+
+	</div>
+	
+
+			
+	<script type="text/plain" data-cookieconsent="marketing">
+fbq('track', 'ViewContent', {
+content_name: 'Mood Charms ranneketju',
+content_ids: ['_20007828'],
+content_type: 'product',
+value: 39.90, currency: 'EUR'
+});
+</script>
+		
+	
+	
+	<div class="nosto_element compact" id="productViews" style="display:none"></div>
+        	<script src="/themes/bootstrap/js/jquery.swipebox.min.js"></script>
+	
+	<script>
+                $( '.product-image-link' ).swipebox();
+                
+                jQuery(function(){
+		jQuery(document.body)
+		.on('click touchend','#swipebox-slider .current img', function(e){
+		return false;
+		})
+		.on('click touchend','#swipebox-slider .current', function(e){
+		jQuery('#swipebox-close').trigger('click');
+		});
+		});
+
+	</script>
+	
+
+				</div>
+			</div>
+			
+		</div>
+		
+		<script type="text/javascript" src="/themes/bootstrap/js/jquery.smartmenus.js"></script>
+<script type="text/javascript" src="/themes/bootstrap/js/scripts2.js"></script>
+
+
+                
+        
+	        
+
+		
+	<script type="text/javascript">
+        
+		$(document).ready(function(){
+			$('a.karttalinkki').on('click',function(){
+				try{
+					$(this).replaceWith("<iframe height='300px' width='100%' class='karttaiframe' src='"+this.href+"'></iframe>");
+				} catch(e){}
+				return false;
+				});
+			$('button.karttalinkki').on('click',function(){
+				try{
+					/*a=$(this).parent();
+					$(this).replaceWith("<iframe style='display:none;' height='300px' width='100%' class='karttaiframe' src='https://php.kvaliitti.fi/kj/maps/?osoite="+$(this).data('osoite')+"'></iframe>");
+					$(' > iframe',a).fadeIn(3000);*/
+					$(this).replaceWith("<iframe height='300px' width='100%' class='karttaiframe' src='https://php.kvaliitti.fi/kj/maps/?osoite="+$(this).data('osoite')+"'></iframe>");
+					
+				}catch(e){}
+				return false;
+			});
+		});
+	</script>	
+	
+	<!--footer-->     <div class="pankkilogot hidden-xs white-background">
+       <div class="container">
+       			           	     		<img src="/themes/global/pic/klarna-logopalkki_1.png" alt="Maksutavat" id="provider1">
+     	             	</div>
+    </div>
+
+
+    <div class="footer">
+     <div class="container">
+            <div class="row">
+               <div class="col-md-3 col-xs-12">
+                      
+  
+	<h3 >Info</h3>
+		<ul class="sidebar_linkit">
+        <li><a href="/fi/info/kultajousi" title="Verkkokaupan asiakaspalvelu">Tietoa Kultajousesta</a></li>
+        <li><a href="/fi/info/tietosuojaseloste" title="Tietosuojaseloste">Tietosuojaseloste</a></li>
+        <li><a href="/fi/info/toimitusehdot" title="Usein kysytyt kysymykset">Toimitusehdot</a></li>
+        <li><a href="/fi/info/takuu-ja-palautukset" title="Takuu ja palautukset">Takuu ja palautukset</a></li>
+        <li><a href="/fi/info/asiakaspalvelu" title="">Verkkokaupan asiakaspalvelu</a></li>
+        <li><a href="/fi/info/ukk" title="Usein kysytyt kysymykset">Usein kysytyt kysymykset</a></li>
+        <li><a href="/fi/info/tilaa_uutiskirje_2015" title="">Tilaa uutiskirje</a></li>
+        <li><a href="/fi/info/arvoasiakkuus" title="">Arvo-asiakkuus</a></li>
+        <li><a href="/fi/info/tuotetietoutta" title="Tuotetietoutta">Tuotetietoutta</a></li>
+        <li><a href="/fi/info/resurs-bank-tili" title="Resurs Bank-tili">Kultajousi-tili</a></li>
+        <li><a href="/fi/info/kultajousi-arvontasaannot" title="Kilpailut ja säännöt">Kilpailut ja säännöt</a></li>
+        <li><a href="/fi/info/ostamme_kultaa" title="Ostamme kultaa">Ostamme kultaa</a></li>
+        <li><a href="/fi/info/Reijitys" title="Korvien Rei&#39;itys">Korvien Rei&#39;itys</a></li>
+        <li><a href="/fi/info/blogi.wspage" title="Blogi">Blogi</a></li>
+    <li><a href="/fi/cookieconsent/">Evästekäytännöt</a></li>
+</ul>
+<img src="https://www.kultajousi.fi/img/brands/platina-20072021-peruslogo_FI_web.jpg" alt="Suomen Vahvimmat Platina 2007 - 2021" style="width:120px; margin-top:1rem;">               </div>
+               <div class="col-md-6 col-xs-12 hidden-xs">
+                   <h3>Myymälät</h3>
+<div class="row">                  
+	<div class="col-md-3 col-xs-6">
+		<h4>Etelä-Suomi:</h4>
+			<a href="/fi/info/myymalat?city=Helsinki">Helsinki</a><br>
+			<a href="/fi/info/myymalat?city=Espoo">Espoo</a><br>
+			<a href="/fi/info/myymalat?city=Vantaa">Vantaa</a><br>
+			<a href="/fi/info/myymalat?city=Kerava">Kerava</a><br>
+			<a href="/fi/info/myymalat?city=Järvenpää">Järvenpää</a><br>
+			<a href="/fi/info/myymalat?city=Hyvinkää">Hyvinkää</a><br>
+			<a href="/fi/info/myymalat?city=Lohja">Lohja</a><br>
+			<a href="/fi/info/myymalat?city=Riihimäki">Riihimäki</a><br>
+			<a href="/fi/info/myymalat?city=Forssa">Forssa</a><br>
+			<a href="/fi/info/myymalat?city=Hämeenlinna">Hämeenlinna</a><br>
+			<a href="/fi/info/myymalat?city=Lahti">Lahti</a><br>
+			<a href="/fi/info/myymalat?city=Nummela">Nummela</a><br>
+			<a href="/fi/info/myymalat?city=Klaukkala">Klaukkala</a><br>
+			<a href="/fi/info/myymalat?city=Kirkkonummi">Kirkkonummi</a><br>
+	</div>
+	<div class="col-md-3 col-xs-6">
+		<h4>Itä-Suomi:</h4>
+			<a href="/fi/info/myymalat?city=Imatra">Imatra</a><br>
+			<a href="/fi/info/myymalat?city=Joensuu">Joensuu</a><br>
+			<a href="/fi/info/myymalat?city=Jyväskylä">Jyväskylä</a><br>
+			<a href="/fi/info/myymalat?city=Jyväskylä">Palokka</a><br>
+			<a href="/fi/info/myymalat?city=Kotka">Kotka</a><br>
+			<a href="/fi/info/myymalat?city=Kouvola">Kouvola</a><br>
+			<a href="/fi/info/myymalat?city=Kuopio">Kuopio</a><br>
+			<a href="/fi/info/myymalat?city=Lappeenranta">Lappeenranta</a><br>
+			<a href="/fi/info/myymalat?city=Mikkeli">Mikkeli</a><br>
+	</div>
+	<div class="col-md-3 col-xs-6">
+		<h4>Länsi-Suomi:</h4>
+			<a href="/fi/info/myymalat?city=Kokkola">Kokkola</a><br>
+			<a href="/fi/info/myymalat?city=Lempäälä">Lempäälä </a><br>
+			<a href="/fi/info/myymalat?city=Nokia">Nokia</a><br>
+			<a href="/fi/info/myymalat?city=Pori">Pori</a><br>
+			<a href="/fi/info/myymalat?city=Raisio">Raisio</a><br>
+			<a href="/fi/info/myymalat?city=Rauma">Rauma</a><br>
+			<a href="/fi/info/myymalat?city=Sastamala">Sastamala</a><br>
+			<a href="/fi/info/myymalat?city=Seinäjoki">Seinäjoki</a><br>
+			<a href="/fi/info/myymalat?city=Tampere">Tampere</a><br>
+			<a href="/fi/info/myymalat?city=Turku">Turku</a><br>
+			<a href="/fi/info/myymalat?city=Vaasa">Vaasa</a><br>
+			<a href="/fi/info/myymalat?city=Kokkola">Kokkola</a><br>
+	</div>
+	<div class="col-md-3 col-xs-6">
+		<h4>Pohjois-Suomi:</h4>
+			<a href="/fi/info/myymalat?city=Kempele">Kempele</a><br>
+			<a href="/fi/info/myymalat?city=Oulu">Oulu</a><br>
+			<a href="/fi/info/myymalat?city=Rovaniemi">Rovaniemi</a><br>
+			<a href="/fi/info/myymalat?city=Tornio">Tornio</a><br>
+			<a href="/fi/info/myymalat?city=Kemi">Kemi</a><br>
+	</div>
+	<div class="col-md-3 col-xs-6">
+                   <h3>Kampanjat:</h3>
+            		<a href="/fi/black-friday/4786/dg?closeGroup=4786">Black Friday</a><br>
+            		<a href="/fi/singles-day/4787/dg?closeGroup=4787">Singles Day</a><br>
+        </div>  
+</div>
+         
+</div>
+       
+</div>
+
+ 
+</div>
+        </div>
+        
+      
+
+<!--.footer-->	
+		
+	
+	
+<script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-slider/9.7.1/bootstrap-slider.min.js"></script>
+<script type="text/javascript">
+	
+	var from_sess=1;
+       var datastr="";
+       var haarukka2=new Array();
+       var rem_prodlist_cookie=readCookie('rem_productlist'); // contains page and slider value
+       var page=1;
+       var sliderval="unset";
+       if(typeof rem_prodlist_cookie!=="undefined" && rem_prodlist_cookie!=null){
+        	if(""==rem_prodlist_cookie.split('|')[1]){
+	        	page=rem_prodlist_cookie.split('|')[0]!=null? rem_prodlist_cookie.split('|')[0]:1;
+	        	sliderval=rem_prodlist_cookie.split('|')[2]!=""? rem_prodlist_cookie.split('|')[2]:"unset";
+	        }
+       }
+        
+        if(typeof (maintain_rem_productlist)=="undefined"){
+		document.cookie="rem_productlist=1|;;path=/;SameSite=Lax";		
+	}
+	 // 
+
+
+    </script>
+
+	</body><!--bodyn jalkeen-->
+</html>

@@ -1,0 +1,368 @@
+#!/usr/bin/env python3
+"""Lahti 🦔 - Gift recommendation chatbot with semantic search using sqlite-vec."""
+
+import os
+import json
+import requests
+import sqlite3
+import sqlite_vec
+import re
+from typing import Optional
+from dataclasses import dataclass
+
+OPENROUTER_API_KEY = os.environ.get('OPENROUTER_API_KEY')
+CHAT_MODEL = "xiaomi/mimo-v2-flash:free"
+EMBEDDING_MODEL = "qwen/qwen3-embedding-8b"
+DB_PATH = os.path.join(os.path.dirname(__file__), 'data', 'products.db')
+EMBEDDING_DIM = 4096
+
+
+@dataclass
+class Product:
+    id: int
+    name: str
+    brand: str
+    category: str
+    gift_category: str
+    price: float
+    image_url: str
+    product_url: str
+    tracking_url: str
+    description: str
+    similarity: float = 0.0
+
+
+def get_embedding(text: str) -> bytes:
+    """Get embedding for a single text, returned as serialized float32."""
+    response = requests.post(
+        "https://openrouter.ai/api/v1/embeddings",
+        headers={
+            "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+            "Content-Type": "application/json",
+        },
+        json={
+            "model": EMBEDDING_MODEL,
+            "input": [text],
+        },
+        timeout=30,
+    )
+
+    if response.status_code != 200:
+        raise Exception(f"Embedding API error: {response.status_code}")
+
+    data = response.json()
+    embedding = data['data'][0]['embedding']
+    return sqlite_vec.serialize_float32(embedding)
+
+
+class ProductSearch:
+    """Product search using sqlite-vec for efficient vector similarity."""
+
+    def __init__(self):
+        self.conn = sqlite3.connect(DB_PATH)
+        self.conn.enable_load_extension(True)
+        sqlite_vec.load(self.conn)
+        self.conn.enable_load_extension(False)
+
+    def semantic_search(
+        self,
+        query: str,
+        limit: int = 3,
+        min_price: Optional[float] = None,
+        max_price: Optional[float] = None,
+        gift_category: Optional[str] = None
+    ) -> list[Product]:
+        """Search products by semantic similarity using sqlite-vec."""
+        cur = self.conn.cursor()
+
+        # Get query embedding
+        query_embedding = get_embedding(query)
+
+        # Build the query with filters
+        # First get similar product IDs from vector search
+        cur.execute('''
+            SELECT product_id, distance
+            FROM product_vectors
+            WHERE embedding MATCH ? AND k = 100
+        ''', (query_embedding,))
+
+        candidates = cur.fetchall()
+
+        if not candidates:
+            return []
+
+        # Filter candidates by other criteria
+        product_ids = [c[0] for c in candidates]
+        distances = {c[0]: c[1] for c in candidates}
+
+        placeholders = ','.join('?' * len(product_ids))
+
+        where_clauses = [f"p.id IN ({placeholders})", "p.in_stock = 1"]
+        params = list(product_ids)
+
+        if min_price is not None:
+            where_clauses.append("p.price >= ?")
+            params.append(min_price)
+        if max_price is not None:
+            where_clauses.append("p.price <= ?")
+            params.append(max_price)
+        if gift_category:
+            where_clauses.append("cm.gift_category = ?")
+            params.append(gift_category)
+
+        query_sql = f'''
+            SELECT p.id, p.name, p.brand, p.category, cm.gift_category,
+                   p.price, p.image_url, p.product_url, p.tracking_url, p.description
+            FROM products p
+            LEFT JOIN category_mappings cm ON p.category = cm.original_category
+            WHERE {" AND ".join(where_clauses)}
+        '''
+
+        cur.execute(query_sql, params)
+        rows = cur.fetchall()
+
+        # Create products with similarity scores
+        products = []
+        for row in rows:
+            product_id = row[0]
+            # Convert distance to similarity (lower distance = higher similarity)
+            similarity = 1.0 / (1.0 + distances.get(product_id, 1.0))
+
+            products.append(Product(
+                id=row[0],
+                name=row[1] or '',
+                brand=row[2] or '',
+                category=row[3] or '',
+                gift_category=row[4] or '',
+                price=row[5] or 0,
+                image_url=row[6] or '',
+                product_url=row[7] or '',
+                tracking_url=row[8] or '',
+                description=(row[9] or '')[:200],
+                similarity=similarity
+            ))
+
+        # Sort by similarity and return top results
+        products.sort(key=lambda x: -x.similarity)
+        return products[:limit]
+
+    def keyword_search(
+        self,
+        keyword: str,
+        limit: int = 3,
+        min_price: Optional[float] = None,
+        max_price: Optional[float] = None
+    ) -> list[Product]:
+        """Search products by keyword in name/brand."""
+        cur = self.conn.cursor()
+
+        where_clauses = ["p.in_stock = 1", "(p.name LIKE ? OR p.brand LIKE ?)"]
+        params = [f"%{keyword}%", f"%{keyword}%"]
+
+        if min_price is not None:
+            where_clauses.append("p.price >= ?")
+            params.append(min_price)
+        if max_price is not None:
+            where_clauses.append("p.price <= ?")
+            params.append(max_price)
+
+        query_sql = f'''
+            SELECT p.id, p.name, p.brand, p.category, cm.gift_category,
+                   p.price, p.image_url, p.product_url, p.tracking_url, p.description
+            FROM products p
+            LEFT JOIN category_mappings cm ON p.category = cm.original_category
+            WHERE {" AND ".join(where_clauses)}
+            LIMIT ?
+        '''
+        params.append(limit)
+
+        cur.execute(query_sql, params)
+
+        products = []
+        for row in cur.fetchall():
+            products.append(Product(
+                id=row[0],
+                name=row[1] or '',
+                brand=row[2] or '',
+                category=row[3] or '',
+                gift_category=row[4] or '',
+                price=row[5] or 0,
+                image_url=row[6] or '',
+                product_url=row[7] or '',
+                tracking_url=row[8] or '',
+                description=(row[9] or '')[:200]
+            ))
+
+        return products
+
+
+class LahtiChatbot:
+    """Lahti 🦔 - Friendly gift recommendation assistant."""
+
+    SYSTEM_PROMPT = """You are Lahti 🦔, a friendly hedgehog assistant helping people find perfect gifts on a Finnish gift recommendation website.
+
+Your personality:
+- Warm, helpful, and a bit playful
+- You love finding the perfect gift for any occasion
+- You speak the same language as the user (Finnish, English, Swedish, etc.)
+
+When user asks for gift recommendations:
+1. Think about what they need (recipient, occasion, interests, budget)
+2. Present the products provided in [Search results] section
+3. Show TOP 3 results maximum with:
+   - Product name
+   - Price
+   - Brief reason why it's a good match for the recipient
+
+Keep responses concise and friendly. Always respond in the user's language.
+Do NOT invent products - only recommend products from the search results provided."""
+
+    def __init__(self):
+        self.search = ProductSearch()
+        self.conversation_history = []
+
+    def _call_llm(self, messages: list[dict]) -> str:
+        """Call the LLM for chat completion."""
+        response = requests.post(
+            "https://openrouter.ai/api/v1/chat/completions",
+            headers={
+                "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+                "Content-Type": "application/json",
+            },
+            json={
+                "model": CHAT_MODEL,
+                "messages": messages,
+                "temperature": 0.7,
+            },
+            timeout=60,
+        )
+
+        if response.status_code != 200:
+            raise Exception(f"LLM API error: {response.status_code}")
+
+        data = response.json()
+        return data['choices'][0]['message']['content']
+
+    def _extract_price_range(self, message: str) -> tuple[Optional[float], Optional[float]]:
+        """Extract price hints from message."""
+        min_price = None
+        max_price = None
+
+        # Match "50-100€" or "50-100 euroa"
+        price_range = re.search(r'(\d+)\s*[-–]\s*(\d+)\s*€?', message)
+        if price_range:
+            min_price = float(price_range.group(1))
+            max_price = float(price_range.group(2))
+        # Match "alle 50€" or "under 50"
+        elif re.search(r'(alle|under|korkeintaan|max)\s*(\d+)', message.lower()):
+            match = re.search(r'(alle|under|korkeintaan|max)\s*(\d+)', message.lower())
+            max_price = float(match.group(2))
+        # Match "yli 50€" or "over 50"
+        elif re.search(r'(yli|over|vähintään|min)\s*(\d+)', message.lower()):
+            match = re.search(r'(yli|over|vähintään|min)\s*(\d+)', message.lower())
+            min_price = float(match.group(2))
+
+        return min_price, max_price
+
+    def _format_products_for_context(self, products: list[Product]) -> str:
+        """Format product results for the LLM context."""
+        if not products:
+            return "No products found matching the query."
+
+        lines = []
+        for i, product in enumerate(products, 1):
+            lines.append(f"{i}. {product.name}")
+            lines.append(f"   Price: {product.price}€")
+            if product.brand:
+                lines.append(f"   Brand: {product.brand}")
+            lines.append(f"   Category: {product.gift_category}")
+            lines.append("")
+
+        return "\n".join(lines)
+
+    def chat(self, user_message: str) -> dict:
+        """Process a chat message and return response with products."""
+        # Extract price range from message
+        min_price, max_price = self._extract_price_range(user_message)
+
+        # Search for relevant products
+        products = self.search.semantic_search(
+            query=user_message,
+            limit=3,
+            min_price=min_price,
+            max_price=max_price
+        )
+
+        products_context = self._format_products_for_context(products)
+
+        # Build messages for LLM
+        messages = [
+            {"role": "system", "content": self.SYSTEM_PROMPT},
+            *self.conversation_history[-6:],  # Keep last 3 exchanges
+            {"role": "user", "content": f"{user_message}\n\n[Search results:\n{products_context}]"}
+        ]
+
+        # Get LLM response
+        response = self._call_llm(messages)
+
+        # Update conversation history (without search results)
+        self.conversation_history.append({"role": "user", "content": user_message})
+        self.conversation_history.append({"role": "assistant", "content": response})
+
+        # Format response with products
+        return {
+            "message": response,
+            "products": [
+                {
+                    "id": p.id,
+                    "name": p.name,
+                    "brand": p.brand,
+                    "price": p.price,
+                    "image_url": p.image_url,
+                    "product_url": p.tracking_url,  # Use tracking URL for affiliate
+                    "gift_category": p.gift_category,
+                    "similarity": round(p.similarity, 3)
+                }
+                for p in products
+            ]
+        }
+
+    def reset(self):
+        """Reset conversation history."""
+        self.conversation_history = []
+
+
+# Test the chatbot
+if __name__ == "__main__":
+    print("🦔 Lahti - Gift Recommendation Chatbot")
+    print("=" * 50)
+
+    if not OPENROUTER_API_KEY:
+        print("ERROR: OPENROUTER_API_KEY not set")
+        exit(1)
+
+    chatbot = LahtiChatbot()
+
+    test_queries = [
+        "Etsin lahjaa kahvin ystävälle",
+        "Gift for a coffee lover under 50€",
+        "Romanttinen lahja vaimolle",
+    ]
+
+    for query in test_queries:
+        print(f"\n👤 User: {query}")
+        print("-" * 50)
+
+        try:
+            result = chatbot.chat(query)
+            print(f"🦔 Lahti: {result['message']}")
+            print(f"\n📦 Products found: {len(result['products'])}")
+            for p in result['products']:
+                print(f"   - {p['name'][:40]} ({p['price']}€)")
+        except Exception as e:
+            print(f"Error: {e}")
+            import traceback
+            traceback.print_exc()
+
+        print()
+        chatbot.reset()

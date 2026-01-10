@@ -1,0 +1,125 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Use the color directly instead of using theme() function */
+@layer base {
+  body {
+    color: #343A40;
+    background-color: #f9e5c7;
+  }
+}
+
+@layer components {
+  .container-narrow {
+    @apply max-w-5xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .container-wide {
+    @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+  
+  .card {
+    @apply bg-white rounded-lg shadow p-6 transition;
+  }
+  
+  .card-hover {
+    @apply hover:shadow-md;
+  }
+}
+
+:root {
+  --foreground: #171717;
+  --background: #f9e5c7;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground: #ededed;
+    --background: #0a0a0a;
+  }
+}
+
+/* Paju Cat Animations */
+@keyframes paju-blink {
+  0%, 96%, 100% { transform: scaleY(1); }
+  98% { transform: scaleY(0.1); }
+}
+
+@keyframes paju-ear-twitch {
+  0%, 95%, 100% { transform: rotate(0deg); }
+  97% { transform: rotate(-8deg); }
+  98% { transform: rotate(0deg); }
+}
+
+@keyframes paju-breathe {
+  0%, 100% { transform: scaleY(1); }
+  50% { transform: scaleY(1.01); }
+}
+
+@keyframes paju-paw-left {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px) rotate(-2deg); }
+}
+
+@keyframes paju-paw-right {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px) rotate(-2deg); }
+}
+
+@keyframes paju-tail {
+  0%, 100% {
+    d: path("M 350 400 C 390 410, 450 400, 440 350 S 400 340, 380 350");
+  }
+  20% {
+    d: path("M 350 400 C 380 400, 440 380, 440 320 S 410 280, 400 270");
+  }
+  40% {
+    d: path("M 350 400 C 400 390, 410 330, 410 280 S 425 240, 410 215");
+  }
+  60% {
+    d: path("M 350 400 C 360 380, 430 340, 430 290 S 405 250, 410 225");
+  }
+  80% {
+    d: path("M 350 400 C 370 400, 440 390, 440 340 S 410 300, 390 310");
+  }
+}
+
+.animate-blink {
+  animation: paju-blink 5s infinite;
+  transform-origin: center;
+}
+
+.animate-ear-left {
+  animation: paju-ear-twitch 7s infinite;
+  transform-origin: 190px 180px;
+}
+
+.animate-breathe {
+  animation: paju-breathe 3s infinite ease-in-out;
+  transform-origin: center bottom;
+}
+
+.animate-paw-left {
+  animation: paju-paw-left 3s infinite ease-in-out;
+  transform-origin: 215px 450px;
+}
+
+.animate-paw-right {
+  animation: paju-paw-right 3s infinite ease-in-out 1.5s;
+  transform-origin: 285px 450px;
+}
+
+.tail-path {
+  animation: paju-tail 8s infinite ease-in-out;
+}
